@@ -11522,7 +11522,7 @@
     "sekai_id": 4068,
     "characters": [1, 2, 3, 4],
     "cards": [1434, 1289, 1483, 1333],
-    "banner_type": "Normal",
+    "banner_type": "Memories Gacha",
     "keywords": [],
     "start": 1827172800000,
     "end": 1827604799000
@@ -11581,5 +11581,47 @@
     "banner_type": "Free Pull",
     "keywords": [],
     "characters": [1, 6, 12, 15, 19, 21]
+  },
+  {
+    "id": 924,
+    "name": "Back to Back Gacha",
+    "sekai_id": 4073,
+    "characters": [10, 11, 12],
+    "cards": [1501, 1502, 1503],
+    "banner_type": "Limited Gacha",
+    "keywords": [
+      "vbs",
+      "vivibasu",
+      "vivid bad squad",
+      "squad",
+      "toya",
+      "toya7",
+      "focus"
+    ],
+    "start": 1827604800000,
+    "end": 1828555199000,
+    "event_id": 228
+  },
+  {
+    "id": 925,
+    "name": "Shizuku Hinomori Happy Birthday 2027 Gacha",
+    "sekai_id": 4074,
+    "characters": [8],
+    "cards": [1506],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1827734400000,
+    "end": 1828339199000
+  },
+  {
+    "id": 926,
+    "name": "Shizuku Hinomori Happy Birthday Memories Gacha",
+    "sekai_id": 4075,
+    "characters": [8],
+    "cards": [1294, 1044, 827, 550, 329],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1827734400000,
+    "end": 1828339199000
   }
 ]

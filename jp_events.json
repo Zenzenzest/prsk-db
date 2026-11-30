@@ -4586,5 +4586,25 @@
     "keywords": [],
     "type": "Leo/need Memories Event",
     "sekaipedia": "https://www.sekaipedia.org/wiki/Leo/need_Memories"
+  },
+  {
+    "id": 228,
+    "name": "Spark the Pulse",
+    "unit": "vbs",
+    "cards": [1501, 1502, 1503, 1504, 1505],
+    "start": 1796018400000,
+    "end": 1796817599000,
+    "close": 1796968799000,
+    "event_type": "marathon",
+    "keywords": [
+      "vbs",
+      "vivibasu",
+      "vivid bad squad",
+      "squad",
+      "toya",
+      "toya7",
+      "focus"
+    ],
+    "type": "Toya 7th Focus Event"
   }
 ]

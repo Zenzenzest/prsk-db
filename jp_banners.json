@@ -10905,5 +10905,50 @@
     "cards": [1263, 1110, 1018, 1369, 957, 1141, 1302, 892],
     "keywords": [],
     "en_id": 0
+  },
+  {
+    "id": 767,
+    "name": "Back to Backガチャ",
+    "sekai_id": 4073,
+    "characters": [10, 11, 12],
+    "banner_type": "Limited Gacha",
+    "start": 1796007600000,
+    "end": 1796957999000,
+    "cards": [1501, 1502, 1503],
+    "keywords": [
+      "vbs",
+      "vivibasu",
+      "vivid bad squad",
+      "squad",
+      "toya",
+      "toya7",
+      "focus"
+    ],
+    "en_id": 924,
+    "event_id": 228
+  },
+  {
+    "id": 768,
+    "name": "[日野森雫]HAPPY BIRTHDAY2026ガチャ",
+    "sekai_id": 4074,
+    "characters": [8],
+    "banner_type": "Birthday",
+    "start": 1796137200000,
+    "end": 1796741999000,
+    "cards": [1506],
+    "keywords": [],
+    "en_id": 925
+  },
+  {
+    "id": 769,
+    "name": "[日野森雫]HAPPY BIRTHDAYメモリーズガチャ",
+    "sekai_id": 4075,
+    "characters": [8],
+    "banner_type": "Birthday",
+    "start": 1796137200000,
+    "end": 1796741999000,
+    "cards": [1294, 1044, 827, 550, 329],
+    "keywords": [],
+    "en_id": 926
   }
 ]

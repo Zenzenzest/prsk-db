@@ -66561,5 +66561,299 @@
             }
         ],
         "name": "SWEET MELODY"
+    },
+    {
+        "id": 1501,
+        "charId": 12,
+        "costumes": [
+            {
+                "id": 2090009,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "12/2247",
+                "thumbnail": "cos2090_unique_head"
+            },
+            {
+                "id": 2090011,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "12/2247a",
+                "thumbnail": "cos2090_unique_head_01"
+            },
+            {
+                "id": 2090013,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "12/2247b",
+                "thumbnail": "cos2090_unique_head_02"
+            },
+            {
+                "id": 2090015,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "12/2247c",
+                "thumbnail": "cos2090_unique_head_03"
+            },
+            {
+                "id": 2090010,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2247",
+                "thumbnail": "cos2090_body"
+            },
+            {
+                "id": 2090012,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2247",
+                "thumbnail": "cos2090_body_01"
+            },
+            {
+                "id": 2090014,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2247",
+                "thumbnail": "cos2090_body_02"
+            },
+            {
+                "id": 2090016,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2247",
+                "thumbnail": "cos2090_body_03"
+            },
+            {
+                "id": 2090049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2247/a01",
+                "thumbnail": "cos2090_head"
+            },
+            {
+                "id": 2090050,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2247/a01",
+                "thumbnail": "cos2090_head_01"
+            },
+            {
+                "id": 2090051,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2247/a01",
+                "thumbnail": "cos2090_head_02"
+            },
+            {
+                "id": 2090052,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2247/a01",
+                "thumbnail": "cos2090_head_03"
+            },
+            {
+                "id": 2090053,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "12/2247n",
+                "thumbnail": "cos2090_unique_hair"
+            }
+        ],
+        "name": "Chill Evergreen"
+    },
+    {
+        "id": 1502,
+        "charId": 10,
+        "costumes": [
+            {
+                "id": 2091073,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "10/2245",
+                "thumbnail": "cos2091_unique_head"
+            },
+            {
+                "id": 2091075,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "10/2245a",
+                "thumbnail": "cos2091_unique_head_01"
+            },
+            {
+                "id": 2091077,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "10/2245b",
+                "thumbnail": "cos2091_unique_head_02"
+            },
+            {
+                "id": 2091079,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "10/2245c",
+                "thumbnail": "cos2091_unique_head_03"
+            },
+            {
+                "id": 2091074,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2245",
+                "thumbnail": "cos2091_body"
+            },
+            {
+                "id": 2091076,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2245",
+                "thumbnail": "cos2091_body_01"
+            },
+            {
+                "id": 2091078,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2245",
+                "thumbnail": "cos2091_body_02"
+            },
+            {
+                "id": 2091080,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2245",
+                "thumbnail": "cos2091_body_03"
+            },
+            {
+                "id": 2091161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2245/a03",
+                "thumbnail": "cos2091_head"
+            },
+            {
+                "id": 2091162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2245/a03",
+                "thumbnail": "cos2091_head_01"
+            },
+            {
+                "id": 2091163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2245/a03",
+                "thumbnail": "cos2091_head_02"
+            },
+            {
+                "id": 2091164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2245/a03",
+                "thumbnail": "cos2091_head_03"
+            },
+            {
+                "id": 2091165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "10/2245n",
+                "thumbnail": "cos2091_unique_hair"
+            }
+        ],
+        "name": "Vivid Sprout"
+    },
+    {
+        "id": 1503,
+        "charId": 11,
+        "costumes": [
+            {
+                "id": 2092001,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "11/2246",
+                "thumbnail": "cos2092_unique_head"
+            },
+            {
+                "id": 2092003,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "11/2246a",
+                "thumbnail": "cos2092_unique_head_01"
+            },
+            {
+                "id": 2092005,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "11/2246b",
+                "thumbnail": "cos2092_unique_head_02"
+            },
+            {
+                "id": 2092007,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "11/2246c",
+                "thumbnail": "cos2092_unique_head_03"
+            },
+            {
+                "id": 2092002,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2246",
+                "thumbnail": "cos2092_body"
+            },
+            {
+                "id": 2092004,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2246",
+                "thumbnail": "cos2092_body_01"
+            },
+            {
+                "id": 2092006,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2246",
+                "thumbnail": "cos2092_body_02"
+            },
+            {
+                "id": 2092008,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2246",
+                "thumbnail": "cos2092_body_03"
+            },
+            {
+                "id": 2092049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2246/a02",
+                "thumbnail": "cos2092_head"
+            },
+            {
+                "id": 2092050,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2246/a02",
+                "thumbnail": "cos2092_head_01"
+            },
+            {
+                "id": 2092051,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2246/a02",
+                "thumbnail": "cos2092_head_02"
+            },
+            {
+                "id": 2092052,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2246/a02",
+                "thumbnail": "cos2092_head_03"
+            },
+            {
+                "id": 2092053,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "11/2246n",
+                "thumbnail": "cos2092_unique_hair"
+            }
+        ],
+        "name": "Tough Roots"
     }
 ]

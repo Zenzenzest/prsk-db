@@ -1087,5 +1087,15 @@
       "Added Ena Mix in Rotations - Seasonal/Holiday - White Day and marked it as questionable"
     ],
     "date": 1795395707000
+  },
+  {
+    "version": "1.24.15",
+    "title": "Minor adjustments",
+    "logs": [
+      "Show all cards option when picking a card for main team in WL3",
+      "Fixed Chart Viewer SFX offset not working",
+      "Fixed Chart Engine not rendering notes from charts whose hi-speed line ends with trailing comma (introduced in ラプラスショコラ)"
+    ],
+    "date": 1796016656000
   }
 ]
