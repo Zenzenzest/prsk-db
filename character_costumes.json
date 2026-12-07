@@ -198528,18 +198528,6 @@
         {
           "characterIds": [23],
           "tab": "misc",
-          "head": {
-            "glb": "a05.glb",
-            "baseUrl": "kr/characterv2/head_optional/1136/a05_d/",
-            "textures": {
-              "accH": "tex_acc_1136_a05_01_H.png",
-              "accC": "tex_acc_1136_a05_01_C.png",
-              "accS": "tex_acc_1136_a05_01_S.png"
-            },
-            "thumbnail": "cos01136_head",
-            "hasVariant": true
-          },
-          "nVariant": false,
           "body": {
             "glb": "boys.glb",
             "baseUrl": "kr/characterv2/body/99/1136/boys_d/",
@@ -198550,7 +198538,20 @@
             },
             "thumbnail": "cos01136_body",
             "hasVariant": true
-          }
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1136/a05_d/",
+              "textures": {
+                "accH": "tex_acc_1136_a05_01_H.png",
+                "accC": "tex_acc_1136_a05_01_C.png",
+                "accS": "tex_acc_1136_a05_01_S.png"
+              },
+              "thumbnail": "cos01136_head",
+              "hasVariant": true
+            }
+          ]
         }
       ],
       "region": "kr",
@@ -199480,13 +199481,565 @@
       ],
       "sourceType": "mission pass",
       "source": 202612
+    },
+    "기적을 전해드릴게요": {
+      "costumeId": "costume_fc4210c0c9bd",
+      "variants": [
+        {
+          "characterIds": [1, 2, 5, 6, 7, 10, 14, 19],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_m.glb",
+            "baseUrl": "kr/characterv2/body/99/1137/ladies_m_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_1137_01_C.png",
+              "bodyH": "tex_bdy_COM_1137_01_H.png",
+              "bodyS": "tex_bdy_COM_1137_01_S.png"
+            },
+            "thumbnail": "cos01137_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1137/a05_d/",
+              "textures": {
+                "accC": "tex_acc_1137_a05_01_C.png",
+                "accS": "tex_acc_1137_a05_01_S.png",
+                "accH": "tex_acc_1137_a05_01_H.png"
+              },
+              "thumbnail": "cos01137_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [3, 18, 24, 25],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_l.glb",
+            "baseUrl": "kr/characterv2/body/99/1137/ladies_l_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_1137_01_C.png",
+              "bodyH": "tex_bdy_COM_1137_01_H.png",
+              "bodyS": "tex_bdy_COM_1137_01_S.png"
+            },
+            "thumbnail": "cos01137_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1137/a05_d/",
+              "textures": {
+                "accC": "tex_acc_1137_a05_01_C.png",
+                "accS": "tex_acc_1137_a05_01_S.png",
+                "accH": "tex_acc_1137_a05_01_H.png"
+              },
+              "thumbnail": "cos01137_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [4, 8, 9, 15, 17, 21, 22],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_s.glb",
+            "baseUrl": "kr/characterv2/body/99/1137/ladies_s_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_1137_01_C.png",
+              "bodyH": "tex_bdy_COM_1137_01_H.png",
+              "bodyS": "tex_bdy_COM_1137_01_S.png"
+            },
+            "thumbnail": "cos01137_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1137/a05_d/",
+              "textures": {
+                "accC": "tex_acc_1137_a05_01_C.png",
+                "accS": "tex_acc_1137_a05_01_S.png",
+                "accH": "tex_acc_1137_a05_01_H.png"
+              },
+              "thumbnail": "cos01137_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [20],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_ss.glb",
+            "baseUrl": "kr/characterv2/body/99/1137/ladies_ss_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_1137_01_C.png",
+              "bodyH": "tex_bdy_COM_1137_01_H.png",
+              "bodyS": "tex_bdy_COM_1137_01_S.png"
+            },
+            "thumbnail": "cos01137_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1137/a05_d/",
+              "textures": {
+                "accC": "tex_acc_1137_a05_01_C.png",
+                "accS": "tex_acc_1137_a05_01_S.png",
+                "accH": "tex_acc_1137_a05_01_H.png"
+              },
+              "thumbnail": "cos01137_head",
+              "hasVariant": true
+            }
+          ]
+        }
+      ],
+      "region": "kr",
+      "sourceType": "mission pass",
+      "source": 202612
+    },
+    " Midwinter Carol": {
+      "costumeId": "costume_6f6689a7678e",
+      "variants": [
+        {
+          "characterIds": [11, 12, 13, 16, 26],
+          "tab": "misc",
+          "body": {
+            "glb": "mens.glb",
+            "baseUrl": "kr/characterv2/body/99/1138/mens_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_1138_01_C.png",
+              "bodyH": "tex_bdy_COM_1138_01_H.png",
+              "bodyS": "tex_bdy_COM_1138_01_S.png"
+            },
+            "thumbnail": "cos01138_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1138/a05_d/",
+              "textures": {
+                "accH": "tex_acc_1138_a05_01_H.png",
+                "accC": "tex_acc_1138_a05_01_C.png",
+                "accS": "tex_acc_1138_a05_01_S.png"
+              },
+              "thumbnail": "cos01138_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [23],
+          "tab": "misc",
+          "body": {
+            "glb": "boys.glb",
+            "baseUrl": "kr/characterv2/body/99/1138/boys_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_1138_01_C.png",
+              "bodyH": "tex_bdy_COM_1138_01_H.png",
+              "bodyS": "tex_bdy_COM_1138_01_S.png"
+            },
+            "thumbnail": "cos01138_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "kr/characterv2/head_optional/1138/a05_d/",
+              "textures": {
+                "accH": "tex_acc_1138_a05_01_H.png",
+                "accC": "tex_acc_1138_a05_01_C.png",
+                "accS": "tex_acc_1138_a05_01_S.png"
+              },
+              "thumbnail": "cos01138_head",
+              "hasVariant": true
+            }
+          ]
+        }
+      ],
+      "region": "kr",
+      "sourceType": "mission pass",
+      "source": 202612
+    },
+    "得闲饮茶": {
+      "costumeId": "costume_7ca685a4133e",
+      "variants": [
+        {
+          "characterIds": [1, 2, 5, 6, 7, 10, 14, 19],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_m.glb",
+            "baseUrl": "cn/characterv2/body/99/26121/ladies_m_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_26121_01_C.png",
+              "bodyH": "tex_bdy_COM_26121_01_H.png",
+              "bodyS": "tex_bdy_COM_26121_01_S.png"
+            },
+            "thumbnail": "cos26121_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a04.glb",
+              "baseUrl": "cn/characterv2/head_optional/26121/a04_d/",
+              "textures": {
+                "accS": "tex_acc_26121_a04_01_S.png",
+                "accC": "tex_acc_26121_a04_01_C.png",
+                "accH": "tex_acc_26121_a04_01_H.png"
+              },
+              "thumbnail": "cos26121_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [3, 18, 24, 25],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_l.glb",
+            "baseUrl": "cn/characterv2/body/99/26121/ladies_l_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_26121_01_C.png",
+              "bodyH": "tex_bdy_COM_26121_01_H.png",
+              "bodyS": "tex_bdy_COM_26121_01_S.png"
+            },
+            "thumbnail": "cos26121_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a04.glb",
+              "baseUrl": "cn/characterv2/head_optional/26121/a04_d/",
+              "textures": {
+                "accS": "tex_acc_26121_a04_01_S.png",
+                "accC": "tex_acc_26121_a04_01_C.png",
+                "accH": "tex_acc_26121_a04_01_H.png"
+              },
+              "thumbnail": "cos26121_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [4, 8, 9, 15, 17, 21, 22],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_s.glb",
+            "baseUrl": "cn/characterv2/body/99/26121/ladies_s_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_26121_01_C.png",
+              "bodyH": "tex_bdy_COM_26121_01_H.png",
+              "bodyS": "tex_bdy_COM_26121_01_S.png"
+            },
+            "thumbnail": "cos26121_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a04.glb",
+              "baseUrl": "cn/characterv2/head_optional/26121/a04_d/",
+              "textures": {
+                "accS": "tex_acc_26121_a04_01_S.png",
+                "accC": "tex_acc_26121_a04_01_C.png",
+                "accH": "tex_acc_26121_a04_01_H.png"
+              },
+              "thumbnail": "cos26121_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [20],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_ss.glb",
+            "baseUrl": "cn/characterv2/body/99/26121/ladies_ss_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_26121_01_C.png",
+              "bodyH": "tex_bdy_COM_26121_01_H.png",
+              "bodyS": "tex_bdy_COM_26121_01_S.png"
+            },
+            "thumbnail": "cos26121_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a04.glb",
+              "baseUrl": "cn/characterv2/head_optional/26121/a04_d/",
+              "textures": {
+                "accS": "tex_acc_26121_a04_01_S.png",
+                "accC": "tex_acc_26121_a04_01_C.png",
+                "accH": "tex_acc_26121_a04_01_H.png"
+              },
+              "thumbnail": "cos26121_head",
+              "hasVariant": true
+            }
+          ]
+        }
+      ],
+      "region": "cn",
+      "sourceType": "mission pass",
+      "source": 202612
+    },
+    "墨韵丹青": {
+      "costumeId": "costume_608fb08f6f4c",
+      "variants": [
+        {
+          "characterIds": [11, 12, 13, 16, 26],
+          "tab": "misc",
+          "body": {
+            "glb": "mens.glb",
+            "baseUrl": "cn/characterv2/body/99/26122/mens_d/",
+            "textures": {
+              "bodyS": "tex_bdy_COM_26122_01_S.png",
+              "bodyH": "tex_bdy_COM_26122_01_H.png",
+              "bodyC": "tex_bdy_COM_26122_01_C.png"
+            },
+            "thumbnail": "cos26122_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a01.glb",
+              "baseUrl": "cn/characterv2/head_optional/26122/a01_d/",
+              "textures": {
+                "accH": "tex_acc_26122_a01_01_H.png",
+                "accS": "tex_acc_26122_a01_01_S.png",
+                "accC": "tex_acc_26122_a01_01_C.png"
+              },
+              "thumbnail": "cos26122_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [23],
+          "tab": "misc",
+          "body": {
+            "glb": "boys.glb",
+            "baseUrl": "cn/characterv2/body/99/26122/boys_d/",
+            "textures": {
+              "bodyS": "tex_bdy_COM_26122_01_S.png",
+              "bodyH": "tex_bdy_COM_26122_01_H.png",
+              "bodyC": "tex_bdy_COM_26122_01_C.png"
+            },
+            "thumbnail": "cos26122_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a01.glb",
+              "baseUrl": "cn/characterv2/head_optional/26122/a01_d/",
+              "textures": {
+                "accH": "tex_acc_26122_a01_01_H.png",
+                "accS": "tex_acc_26122_a01_01_S.png",
+                "accC": "tex_acc_26122_a01_01_C.png"
+              },
+              "thumbnail": "cos26122_head",
+              "hasVariant": true
+            }
+          ]
+        }
+      ],
+      "region": "cn",
+      "sourceType": "mission pass",
+      "source": 202612
+    },
+    "DIGITAL ROCK☆DIVA": {
+      "costumeId": "costume_d1b75ae80aa1",
+      "variants": [
+        {
+          "characterIds": [1, 2, 5, 6, 7, 10, 14, 19],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_m.glb",
+            "baseUrl": "en/characterv2/body/99/2263/ladies_m_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_2262_01_C.png",
+              "bodyS": "tex_bdy_COM_2262_01_S.png",
+              "bodyH": "tex_bdy_COM_2262_01_H.png"
+            },
+            "thumbnail": "cos8084_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "en/characterv2/head_optional/2263/a05_d/",
+              "textures": {
+                "accS": "tex_acc_2262_01_S.png",
+                "accH": "tex_acc_2262_01_H.png",
+                "accC": "tex_acc_2262_01_C.png"
+              },
+              "thumbnail": "cos8084_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [3, 18, 24, 25],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_l.glb",
+            "baseUrl": "en/characterv2/body/99/2263/ladies_l_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_2262_01_C.png",
+              "bodyS": "tex_bdy_COM_2262_01_S.png",
+              "bodyH": "tex_bdy_COM_2262_01_H.png"
+            },
+            "thumbnail": "cos8084_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "en/characterv2/head_optional/2263/a05_d/",
+              "textures": {
+                "accS": "tex_acc_2262_01_S.png",
+                "accH": "tex_acc_2262_01_H.png",
+                "accC": "tex_acc_2262_01_C.png"
+              },
+              "thumbnail": "cos8084_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [4, 8, 9, 15, 17, 21, 22],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_s.glb",
+            "baseUrl": "en/characterv2/body/99/2263/ladies_s_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_2262_01_C.png",
+              "bodyS": "tex_bdy_COM_2262_01_S.png",
+              "bodyH": "tex_bdy_COM_2262_01_H.png"
+            },
+            "thumbnail": "cos8084_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "en/characterv2/head_optional/2263/a05_d/",
+              "textures": {
+                "accS": "tex_acc_2262_01_S.png",
+                "accH": "tex_acc_2262_01_H.png",
+                "accC": "tex_acc_2262_01_C.png"
+              },
+              "thumbnail": "cos8084_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [20],
+          "tab": "misc",
+          "body": {
+            "glb": "ladies_ss.glb",
+            "baseUrl": "en/characterv2/body/99/2263/ladies_ss_d/",
+            "textures": {
+              "bodyC": "tex_bdy_COM_2262_01_C.png",
+              "bodyS": "tex_bdy_COM_2262_01_S.png",
+              "bodyH": "tex_bdy_COM_2262_01_H.png"
+            },
+            "thumbnail": "cos8084_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "en/characterv2/head_optional/2263/a05_d/",
+              "textures": {
+                "accS": "tex_acc_2262_01_S.png",
+                "accH": "tex_acc_2262_01_H.png",
+                "accC": "tex_acc_2262_01_C.png"
+              },
+              "thumbnail": "cos8084_head",
+              "hasVariant": true
+            }
+          ]
+        }
+      ],
+      "region": "en",
+      "sourceType": "gacha banner",
+      "source": 101204
+    },
+    "VIRTUAL ROCK☆STAR": {
+      "costumeId": "costume_05e0f0c39a2a",
+      "variants": [
+        {
+          "characterIds": [11, 12, 13, 16, 26],
+          "tab": "misc",
+          "body": {
+            "glb": "mens.glb",
+            "baseUrl": "en/characterv2/body/99/2262/mens_d/",
+            "textures": {
+              "bodyH": "tex_bdy_COM_2261_01_H.png",
+              "bodyC": "tex_bdy_COM_2261_01_C.png",
+              "bodyS": "tex_bdy_COM_2261_01_S.png"
+            },
+            "thumbnail": "cos8085_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "en/characterv2/head_optional/2262/a05_d/",
+              "textures": {
+                "accH": "tex_acc_2261_01_H.png",
+                "accS": "tex_acc_2261_01_S.png",
+                "accC": "tex_acc_2261_01_C.png"
+              },
+              "thumbnail": "cos8085_head",
+              "hasVariant": true
+            }
+          ]
+        },
+        {
+          "characterIds": [23],
+          "tab": "misc",
+          "body": {
+            "glb": "boys.glb",
+            "baseUrl": "en/characterv2/body/99/2262/boys_d/",
+            "textures": {
+              "bodyH": "tex_bdy_COM_2261_01_H.png",
+              "bodyC": "tex_bdy_COM_2261_01_C.png",
+              "bodyS": "tex_bdy_COM_2261_01_S.png"
+            },
+            "thumbnail": "cos8085_body",
+            "hasVariant": true
+          },
+          "accessories": [
+            {
+              "glb": "a05.glb",
+              "baseUrl": "en/characterv2/head_optional/2262/a05_d/",
+              "textures": {
+                "accH": "tex_acc_2261_01_H.png",
+                "accS": "tex_acc_2261_01_S.png",
+                "accC": "tex_acc_2261_01_C.png"
+              },
+              "thumbnail": "cos8085_head",
+              "hasVariant": true
+            }
+          ]
+        }
+      ],
+      "region": "en",
+      "sourceType": "gacha banner",
+      "source": 101204
     }
   },
   "stats": {
-    "totalGlbFiles": 11711,
-    "uniqueCostumes": 1324,
-    "totalVariants": 18731,
-    "totalVariantGroups": 4913,
+    "totalGlbFiles": 11735,
+    "uniqueCostumes": 1330,
+    "totalVariants": 18809,
+    "totalVariantGroups": 4931,
     "totalUnmatched": 120
   }
 }

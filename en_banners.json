@@ -7777,8 +7777,8 @@
     "sekai_id": 593,
     "name": "4★ Character Guaranteed Gacha",
     "characters": [2, 8, 10, 16, 18, 23],
-    "start": 1759258800000,
-    "end": 4102401599000,
+    "start": 1727726400000,
+    "end": 1790751599000,
     "cards": [265, 185, 192, 719, 412, 542],
     "keywords": [],
     "banner_type": "4★ Guaranteed"
@@ -11576,7 +11576,7 @@
     "name": "2026 Black Friday 10x Free Gacha",
     "sekai_id": 101181,
     "start": 1795766400000,
-    "end": 1796673599000,
+    "end": 1795852799000,
     "cards": [1047, 1202, 1065, 1141, 1208, 1157],
     "banner_type": "Free Pull",
     "keywords": [],
@@ -11623,5 +11623,16 @@
     "keywords": [],
     "start": 1827734400000,
     "end": 1828339199000
+  },
+  {
+    "id": 927,
+    "name": "5th Anniversary Premium Gift Gacha",
+    "sekai_id": 101204,
+    "start": 1796673600000,
+    "end": 1797623999000,
+    "cards": [1207, 1098, 1176, 1035, 994, 1011],
+    "banner_type": "Premium Gift",
+    "keywords": [],
+    "characters": [2, 5, 11, 14, 20, 25]
   }
 ]

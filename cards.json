@@ -22497,7 +22497,8 @@
     "charId": 12,
     "character": "Aoyagi Toya",
     "unit": "Vivid BAD SQUAD",
-    "skillId": 7
+    "skillId": 7,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/The_Shape_of_%22Passion%22_in_Hand"
   },
   {
     "id": 1502,
@@ -22511,7 +22512,8 @@
     "charId": 10,
     "character": "Shiraishi An",
     "unit": "Vivid BAD SQUAD",
-    "skillId": 4
+    "skillId": 4,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/Losing_Focus_in_Class"
   },
   {
     "id": 1503,
@@ -22525,7 +22527,8 @@
     "charId": 11,
     "character": "Shinonome Akito",
     "unit": "Vivid BAD SQUAD",
-    "skillId": 10
+    "skillId": 10,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/A_Taunt_for_a_Taunt"
   },
   {
     "id": 1504,
@@ -22540,7 +22543,8 @@
     "character": "Kagamine Rin",
     "unit": "Virtual Singers",
     "skillId": 3,
-    "sub_unit": "Vivid BAD SQUAD"
+    "sub_unit": "Vivid BAD SQUAD",
+    "sekaipedia": "https://www.sekaipedia.org/wiki/A_Sigh_of_Relief"
   },
   {
     "id": 1505,
@@ -22554,7 +22558,8 @@
     "charId": 9,
     "character": "Azusawa Kohane",
     "unit": "Vivid BAD SQUAD",
-    "skillId": 8
+    "skillId": 8,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/Reliable_Allies"
   },
   {
     "id": 1506,
@@ -22568,6 +22573,7 @@
     "charId": 8,
     "character": "Hinomori Shizuku",
     "unit": "MORE MORE JUMP!",
-    "skillId": 14
+    "skillId": 14,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/Happy_Birthday!!_2026_(Shizuku)"
   }
 ]

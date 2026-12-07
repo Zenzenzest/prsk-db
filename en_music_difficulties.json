@@ -27346,5 +27346,45 @@
     "playLevel": 29,
     "totalNoteCount": 753,
     "release": 1790373600000
+  },
+  {
+    "id": 4361,
+    "musicId": 833,
+    "musicDifficulty": "easy",
+    "playLevel": 7,
+    "totalNoteCount": 267,
+    "release": 1796630400000
+  },
+  {
+    "id": 4362,
+    "musicId": 833,
+    "musicDifficulty": "normal",
+    "playLevel": 12,
+    "totalNoteCount": 379,
+    "release": 1796630400000
+  },
+  {
+    "id": 4363,
+    "musicId": 833,
+    "musicDifficulty": "hard",
+    "playLevel": 17,
+    "totalNoteCount": 631,
+    "release": 1796630400000
+  },
+  {
+    "id": 4364,
+    "musicId": 833,
+    "musicDifficulty": "expert",
+    "playLevel": 23,
+    "totalNoteCount": 917,
+    "release": 1796630400000
+  },
+  {
+    "id": 4365,
+    "musicId": 833,
+    "musicDifficulty": "master",
+    "playLevel": 28,
+    "totalNoteCount": 1153,
+    "release": 1796630400000
   }
 ]
