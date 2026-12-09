@@ -8448,7 +8448,7 @@
   },
   {
     "id": 650,
-    "name": "Human×Tech Gacha",
+    "name": "Human x Tech Gacha",
     "sekai_id": 868,
     "characters": [9, 18, 24],
     "cards": [1295, 1296, 1297],
@@ -8466,10 +8466,8 @@
     "cards": [1039, 1040, 1041],
     "banner_type": "Limited Gacha Rerun",
     "keywords": ["niigo", "nightcord", "n25", "focus", "ena5", "ena"],
-    "start": 1798689600000,
-    "end": 1798689600000,
-    "type": "rerun_estimation",
-    "rerun": [1796612400000, 1798253999000],
+    "start": 1797537600000,
+    "end": 1798315199000,
     "tag": "1st Rerun"
   },
   {
@@ -11634,5 +11632,16 @@
     "banner_type": "Premium Gift",
     "keywords": [],
     "characters": [2, 5, 11, 14, 20, 25]
+  },
+  {
+    "id": 928,
+    "name": "Worldwide Costume Gacha Vol. 3",
+    "sekai_id": 871,
+    "start": 1797364800000,
+    "end": 1798055999000,
+    "cards": [1000, 829, 1046, 768, 927, 1135],
+    "banner_type": "Permanent Gacha",
+    "keywords": [],
+    "characters": [4, 5, 11, 14, 20, 23]
   }
 ]
