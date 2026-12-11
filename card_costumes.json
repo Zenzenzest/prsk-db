@@ -66855,5 +66855,278 @@
             }
         ],
         "name": "Tough Roots"
+    },
+    {
+        "id": 1507,
+        "charId": 16,
+        "costumes": [
+            {
+                "id": 2095025,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "16/2222",
+                "thumbnail": "cos2095_unique_head"
+            },
+            {
+                "id": 2095027,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "16/2222a",
+                "thumbnail": "cos2095_unique_head_01"
+            },
+            {
+                "id": 2095029,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "16/2222b",
+                "thumbnail": "cos2095_unique_head_02"
+            },
+            {
+                "id": 2095031,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "16/2222c",
+                "thumbnail": "cos2095_unique_head_03"
+            },
+            {
+                "id": 2095026,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2222",
+                "thumbnail": "cos2095_body"
+            },
+            {
+                "id": 2095028,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2222",
+                "thumbnail": "cos2095_body_01"
+            },
+            {
+                "id": 2095030,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2222",
+                "thumbnail": "cos2095_body_02"
+            },
+            {
+                "id": 2095032,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2222",
+                "thumbnail": "cos2095_body_03"
+            },
+            {
+                "id": 2095049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2222/a05",
+                "thumbnail": "cos2095_head"
+            },
+            {
+                "id": 2095050,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2222/a05",
+                "thumbnail": "cos2095_head_01"
+            },
+            {
+                "id": 2095051,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2222/a05",
+                "thumbnail": "cos2095_head_02"
+            },
+            {
+                "id": 2095052,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2222/a05",
+                "thumbnail": "cos2095_head_03"
+            }
+        ],
+        "name": "Monstrous Shape"
+    },
+    {
+        "id": 1508,
+        "charId": 13,
+        "costumes": [
+            {
+                "id": 2096017,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "13/2221",
+                "thumbnail": "cos2096_unique_head"
+            },
+            {
+                "id": 2096019,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "13/2221a",
+                "thumbnail": "cos2096_unique_head_01"
+            },
+            {
+                "id": 2096021,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "13/2221b",
+                "thumbnail": "cos2096_unique_head_02"
+            },
+            {
+                "id": 2096023,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "13/2221c",
+                "thumbnail": "cos2096_unique_head_03"
+            },
+            {
+                "id": 2096018,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2221",
+                "thumbnail": "cos2096_body"
+            },
+            {
+                "id": 2096020,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2221",
+                "thumbnail": "cos2096_body_01"
+            },
+            {
+                "id": 2096022,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2221",
+                "thumbnail": "cos2096_body_02"
+            },
+            {
+                "id": 2096024,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2221",
+                "thumbnail": "cos2096_body_03"
+            },
+            {
+                "id": 2096049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2221/a05",
+                "thumbnail": "cos2096_head"
+            },
+            {
+                "id": 2096050,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2221/a05",
+                "thumbnail": "cos2096_head_01"
+            },
+            {
+                "id": 2096051,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2221/a05",
+                "thumbnail": "cos2096_head_02"
+            },
+            {
+                "id": 2096052,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2221/a05",
+                "thumbnail": "cos2096_head_03"
+            }
+        ],
+        "name": "Bizarre Man"
+    },
+    {
+        "id": 1509,
+        "charId": 26,
+        "costumes": [
+            {
+                "id": 2097041,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "26/2220",
+                "thumbnail": "cos2097_unique_head"
+            },
+            {
+                "id": 2097043,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "26/2220a",
+                "thumbnail": "cos2097_unique_head_01"
+            },
+            {
+                "id": 2097045,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "26/2220b",
+                "thumbnail": "cos2097_unique_head_02"
+            },
+            {
+                "id": 2097047,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "26/2220c",
+                "thumbnail": "cos2097_unique_head_03"
+            },
+            {
+                "id": 2097042,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2220",
+                "thumbnail": "cos2097_body"
+            },
+            {
+                "id": 2097044,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2220",
+                "thumbnail": "cos2097_body_01"
+            },
+            {
+                "id": 2097046,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2220",
+                "thumbnail": "cos2097_body_02"
+            },
+            {
+                "id": 2097048,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2220",
+                "thumbnail": "cos2097_body_03"
+            },
+            {
+                "id": 2097049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2220/a05",
+                "thumbnail": "cos2097_head"
+            },
+            {
+                "id": 2097050,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2220/a05",
+                "thumbnail": "cos2097_head_01"
+            },
+            {
+                "id": 2097051,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2220/a05",
+                "thumbnail": "cos2097_head_02"
+            },
+            {
+                "id": 2097052,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2220/a05",
+                "thumbnail": "cos2097_head_03"
+            }
+        ],
+        "name": "Strange Man"
     }
 ]

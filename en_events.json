@@ -4558,5 +4558,27 @@
     "type": "Toya 7th Focus Event",
     "sekaipedia": "https://www.sekaipedia.org/wiki/Spark_the_Pulse",
     "music_id": 769
+  },
+  {
+    "id": 229,
+    "name": "Grotesque in the Mirror",
+    "unit": "wxs",
+    "cards": [1507, 1508, 1509, 1510, 1511],
+    "start": 1828566000000,
+    "end": 1829278799000,
+    "close": 1829429999000,
+    "event_type": "marathon",
+    "keywords": [
+      "wxs",
+      "wandasho",
+      "wansho",
+      "wonderland",
+      "showtime",
+      "rui",
+      "rui7",
+      "focus"
+    ],
+    "type": "Rui 7th Focus Event",
+    "music_id": 841
   }
 ]

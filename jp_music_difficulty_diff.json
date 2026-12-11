@@ -1,0 +1,2396 @@
+[
+  {
+    "id": 10,
+    "musicId": 2,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 29,
+    "musicId": 6,
+    "musicDifficulty": "expert",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 30,
+    "musicId": 6,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "33"
+  },
+  {
+    "id": 40,
+    "musicId": 8,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 75,
+    "musicId": 15,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "30"
+  },
+  {
+    "id": 105,
+    "musicId": 21,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 110,
+    "musicId": 22,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 130,
+    "musicId": 26,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 135,
+    "musicId": 27,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 140,
+    "musicId": 28,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 180,
+    "musicId": 36,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 190,
+    "musicId": 38,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 205,
+    "musicId": 41,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 215,
+    "musicId": 43,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 230,
+    "musicId": 46,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "32"
+  },
+  {
+    "id": 245,
+    "musicId": 49,
+    "musicDifficulty": "master",
+    "playLevelBef": "35",
+    "playLevelAft": "35+"
+  },
+  {
+    "id": 250,
+    "musicId": 50,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 260,
+    "musicId": 52,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 275,
+    "musicId": 55,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 300,
+    "musicId": 60,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "31"
+  },
+  {
+    "id": 310,
+    "musicId": 62,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 335,
+    "musicId": 67,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 340,
+    "musicId": 68,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 345,
+    "musicId": 69,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 350,
+    "musicId": 70,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "28"
+  },
+  {
+    "id": 360,
+    "musicId": 72,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 370,
+    "musicId": 74,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 375,
+    "musicId": 75,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 380,
+    "musicId": 76,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 385,
+    "musicId": 77,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 390,
+    "musicId": 78,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "32"
+  },
+  {
+    "id": 405,
+    "musicId": 81,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 410,
+    "musicId": 82,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "28"
+  },
+  {
+    "id": 415,
+    "musicId": 83,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 420,
+    "musicId": 84,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 435,
+    "musicId": 87,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 440,
+    "musicId": 88,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 445,
+    "musicId": 89,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 455,
+    "musicId": 91,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 460,
+    "musicId": 92,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 470,
+    "musicId": 94,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 475,
+    "musicId": 95,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 490,
+    "musicId": 98,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 500,
+    "musicId": 100,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 505,
+    "musicId": 101,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 510,
+    "musicId": 102,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 515,
+    "musicId": 103,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 520,
+    "musicId": 104,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 525,
+    "musicId": 105,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 530,
+    "musicId": 106,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 535,
+    "musicId": 107,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 540,
+    "musicId": 108,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 545,
+    "musicId": 109,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 550,
+    "musicId": 110,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 555,
+    "musicId": 111,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 565,
+    "musicId": 113,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 570,
+    "musicId": 114,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 575,
+    "musicId": 115,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 590,
+    "musicId": 118,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 595,
+    "musicId": 119,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 600,
+    "musicId": 120,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 605,
+    "musicId": 121,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 610,
+    "musicId": 122,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 615,
+    "musicId": 123,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "28"
+  },
+  {
+    "id": 625,
+    "musicId": 125,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 630,
+    "musicId": 126,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "30"
+  },
+  {
+    "id": 635,
+    "musicId": 127,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 639,
+    "musicId": 128,
+    "musicDifficulty": "expert",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 640,
+    "musicId": 128,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 650,
+    "musicId": 130,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 655,
+    "musicId": 131,
+    "musicDifficulty": "master",
+    "playLevelBef": "34",
+    "playLevelAft": "35"
+  },
+  {
+    "id": 670,
+    "musicId": 134,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 675,
+    "musicId": 135,
+    "musicDifficulty": "master",
+    "playLevelBef": "35",
+    "playLevelAft": "35+"
+  },
+  {
+    "id": 680,
+    "musicId": 136,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 685,
+    "musicId": 137,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 695,
+    "musicId": 139,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 700,
+    "musicId": 140,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 705,
+    "musicId": 141,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 710,
+    "musicId": 142,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 715,
+    "musicId": 143,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 720,
+    "musicId": 144,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "27"
+  },
+  {
+    "id": 725,
+    "musicId": 145,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 735,
+    "musicId": 147,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 740,
+    "musicId": 148,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 745,
+    "musicId": 149,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "27"
+  },
+  {
+    "id": 750,
+    "musicId": 150,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 755,
+    "musicId": 151,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 760,
+    "musicId": 152,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 765,
+    "musicId": 153,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 770,
+    "musicId": 154,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 775,
+    "musicId": 155,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 780,
+    "musicId": 156,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 785,
+    "musicId": 157,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 805,
+    "musicId": 161,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 809,
+    "musicId": 162,
+    "musicDifficulty": "expert",
+    "playLevelBef": "31",
+    "playLevelAft": "32"
+  },
+  {
+    "id": 810,
+    "musicId": 162,
+    "musicDifficulty": "master",
+    "playLevelBef": "35",
+    "playLevelAft": "36"
+  },
+  {
+    "id": 815,
+    "musicId": 163,
+    "musicDifficulty": "master",
+    "playLevelBef": "36",
+    "playLevelAft": "36+"
+  },
+  {
+    "id": 820,
+    "musicId": 164,
+    "musicDifficulty": "master",
+    "playLevelBef": "35",
+    "playLevelAft": "36"
+  },
+  {
+    "id": 830,
+    "musicId": 166,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 835,
+    "musicId": 167,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 845,
+    "musicId": 169,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 850,
+    "musicId": 170,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 855,
+    "musicId": 171,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 875,
+    "musicId": 175,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "33"
+  },
+  {
+    "id": 879,
+    "musicId": 176,
+    "musicDifficulty": "expert",
+    "playLevelBef": "31",
+    "playLevelAft": "32"
+  },
+  {
+    "id": 880,
+    "musicId": 176,
+    "musicDifficulty": "master",
+    "playLevelBef": "35",
+    "playLevelAft": "36"
+  },
+  {
+    "id": 895,
+    "musicId": 179,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 905,
+    "musicId": 181,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 915,
+    "musicId": 183,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 919,
+    "musicId": 184,
+    "musicDifficulty": "expert",
+    "playLevelBef": "25",
+    "playLevelAft": "26"
+  },
+  {
+    "id": 925,
+    "musicId": 185,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 929,
+    "musicId": 186,
+    "musicDifficulty": "expert",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 930,
+    "musicId": 186,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "34"
+  },
+  {
+    "id": 940,
+    "musicId": 188,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 945,
+    "musicId": 189,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 965,
+    "musicId": 193,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 975,
+    "musicId": 195,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 985,
+    "musicId": 197,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 995,
+    "musicId": 199,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 1000,
+    "musicId": 200,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1015,
+    "musicId": 203,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1025,
+    "musicId": 205,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1040,
+    "musicId": 208,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1045,
+    "musicId": 209,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 1070,
+    "musicId": 214,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1075,
+    "musicId": 215,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1090,
+    "musicId": 218,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 1100,
+    "musicId": 220,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1115,
+    "musicId": 223,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 1120,
+    "musicId": 224,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1125,
+    "musicId": 225,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1130,
+    "musicId": 226,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1140,
+    "musicId": 228,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "25"
+  },
+  {
+    "id": 1145,
+    "musicId": 229,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 1150,
+    "musicId": 230,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1160,
+    "musicId": 232,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 1165,
+    "musicId": 233,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1170,
+    "musicId": 234,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1175,
+    "musicId": 235,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1185,
+    "musicId": 237,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "27"
+  },
+  {
+    "id": 1195,
+    "musicId": 239,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1210,
+    "musicId": 242,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 1225,
+    "musicId": 245,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1235,
+    "musicId": 247,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "25"
+  },
+  {
+    "id": 1245,
+    "musicId": 249,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "34"
+  },
+  {
+    "id": 1250,
+    "musicId": 250,
+    "musicDifficulty": "master",
+    "playLevelBef": "35",
+    "playLevelAft": "36"
+  },
+  {
+    "id": 1255,
+    "musicId": 251,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1290,
+    "musicId": 258,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 1295,
+    "musicId": 259,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1305,
+    "musicId": 261,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1310,
+    "musicId": 262,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1320,
+    "musicId": 264,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1330,
+    "musicId": 266,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1365,
+    "musicId": 273,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 1370,
+    "musicId": 274,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1375,
+    "musicId": 275,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1385,
+    "musicId": 277,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1405,
+    "musicId": 281,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1465,
+    "musicId": 293,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1470,
+    "musicId": 294,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 1480,
+    "musicId": 296,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1485,
+    "musicId": 297,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1490,
+    "musicId": 298,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1510,
+    "musicId": 302,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1514,
+    "musicId": 303,
+    "musicDifficulty": "expert",
+    "playLevelBef": "25",
+    "playLevelAft": "26"
+  },
+  {
+    "id": 1520,
+    "musicId": 304,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1535,
+    "musicId": 307,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1540,
+    "musicId": 308,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1570,
+    "musicId": 314,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1600,
+    "musicId": 320,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1630,
+    "musicId": 326,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1635,
+    "musicId": 327,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1640,
+    "musicId": 328,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 1644,
+    "musicId": 329,
+    "musicDifficulty": "expert",
+    "playLevelBef": "31",
+    "playLevelAft": "32"
+  },
+  {
+    "id": 1645,
+    "musicId": 329,
+    "musicDifficulty": "master",
+    "playLevelBef": "37",
+    "playLevelAft": "37+"
+  },
+  {
+    "id": 1715,
+    "musicId": 343,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1730,
+    "musicId": 346,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1750,
+    "musicId": 350,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 1770,
+    "musicId": 354,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 1820,
+    "musicId": 364,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1850,
+    "musicId": 370,
+    "musicDifficulty": "master",
+    "playLevelBef": "37",
+    "playLevelAft": "37+"
+  },
+  {
+    "id": 1865,
+    "musicId": 373,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 1895,
+    "musicId": 379,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1900,
+    "musicId": 380,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 1910,
+    "musicId": 382,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1920,
+    "musicId": 384,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "27"
+  },
+  {
+    "id": 1965,
+    "musicId": 393,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 1980,
+    "musicId": 396,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 1995,
+    "musicId": 399,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 2020,
+    "musicId": 404,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 2040,
+    "musicId": 408,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 2045,
+    "musicId": 409,
+    "musicDifficulty": "master",
+    "playLevelBef": "25",
+    "playLevelAft": "25+"
+  },
+  {
+    "id": 2070,
+    "musicId": 414,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2080,
+    "musicId": 416,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2190,
+    "musicId": 438,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 2205,
+    "musicId": 441,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 2220,
+    "musicId": 444,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2245,
+    "musicId": 449,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 2250,
+    "musicId": 450,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 2255,
+    "musicId": 451,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 2280,
+    "musicId": 456,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2285,
+    "musicId": 457,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 2290,
+    "musicId": 458,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 2310,
+    "musicId": 462,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2365,
+    "musicId": 473,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 2380,
+    "musicId": 476,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 2385,
+    "musicId": 477,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2400,
+    "musicId": 480,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2430,
+    "musicId": 486,
+    "musicDifficulty": "master",
+    "playLevelBef": "34",
+    "playLevelAft": "34+"
+  },
+  {
+    "id": 2435,
+    "musicId": 487,
+    "musicDifficulty": "master",
+    "playLevelBef": "34",
+    "playLevelAft": "34+"
+  },
+  {
+    "id": 2455,
+    "musicId": 491,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2465,
+    "musicId": 493,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 2480,
+    "musicId": 496,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2560,
+    "musicId": 512,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 2610,
+    "musicId": 522,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 2670,
+    "musicId": 534,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 2710,
+    "musicId": 542,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 2730,
+    "musicId": 546,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2745,
+    "musicId": 549,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2755,
+    "musicId": 551,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 2759,
+    "musicId": 552,
+    "musicDifficulty": "expert",
+    "playLevelBef": "28",
+    "playLevelAft": "26"
+  },
+  {
+    "id": 2770,
+    "musicId": 554,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2805,
+    "musicId": 561,
+    "musicDifficulty": "master",
+    "playLevelBef": "32",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 2820,
+    "musicId": 564,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 2835,
+    "musicId": 567,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2870,
+    "musicId": 574,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 2890,
+    "musicId": 578,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 2980,
+    "musicId": 596,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 3000,
+    "musicId": 600,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 3035,
+    "musicId": 607,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "25+"
+  },
+  {
+    "id": 3060,
+    "musicId": 612,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 3100,
+    "musicId": 620,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 3109,
+    "musicId": 622,
+    "musicDifficulty": "expert",
+    "playLevelBef": "27",
+    "playLevelAft": "28"
+  },
+  {
+    "id": 3145,
+    "musicId": 629,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 3165,
+    "musicId": 633,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 3195,
+    "musicId": 639,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3235,
+    "musicId": 647,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 3240,
+    "musicId": 648,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 3340,
+    "musicId": 668,
+    "musicDifficulty": "master",
+    "playLevelBef": "34",
+    "playLevelAft": "34+"
+  },
+  {
+    "id": 3360,
+    "musicId": 672,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 3425,
+    "musicId": 685,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 3460,
+    "musicId": 692,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 3500,
+    "musicId": 700,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3510,
+    "musicId": 702,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 3555,
+    "musicId": 711,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 3615,
+    "musicId": 723,
+    "musicDifficulty": "master",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 3650,
+    "musicId": 730,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 3655,
+    "musicId": 731,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3670,
+    "musicId": 734,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3675,
+    "musicId": 735,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3715,
+    "musicId": 743,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3720,
+    "musicId": 744,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 3725,
+    "musicId": 745,
+    "musicDifficulty": "master",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 3775,
+    "musicId": 755,
+    "musicDifficulty": "master",
+    "playLevelBef": "34",
+    "playLevelAft": "34+"
+  },
+  {
+    "id": 3795,
+    "musicId": 759,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 3835,
+    "musicId": 767,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 3845,
+    "musicId": 769,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3875,
+    "musicId": 775,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 3950,
+    "musicId": 790,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "28"
+  },
+  {
+    "id": 3955,
+    "musicId": 791,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 3975,
+    "musicId": 795,
+    "musicDifficulty": "master",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4001,
+    "musicId": 1,
+    "musicDifficulty": "append",
+    "playLevelBef": "25",
+    "playLevelAft": "26"
+  },
+  {
+    "id": 4002,
+    "musicId": 6,
+    "musicDifficulty": "append",
+    "playLevelBef": "34",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 4003,
+    "musicId": 64,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4004,
+    "musicId": 99,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4006,
+    "musicId": 126,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4007,
+    "musicId": 291,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "32"
+  },
+  {
+    "id": 4008,
+    "musicId": 127,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "34"
+  },
+  {
+    "id": 4009,
+    "musicId": 134,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4010,
+    "musicId": 304,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "34"
+  },
+  {
+    "id": 4011,
+    "musicId": 272,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4012,
+    "musicId": 366,
+    "musicDifficulty": "append",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 4014,
+    "musicId": 116,
+    "musicDifficulty": "append",
+    "playLevelBef": "26",
+    "playLevelAft": "25+"
+  },
+  {
+    "id": 4016,
+    "musicId": 95,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4018,
+    "musicId": 52,
+    "musicDifficulty": "append",
+    "playLevelBef": "25",
+    "playLevelAft": "25+"
+  },
+  {
+    "id": 4025,
+    "musicId": 19,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 4026,
+    "musicId": 447,
+    "musicDifficulty": "append",
+    "playLevelBef": "35",
+    "playLevelAft": "35+"
+  },
+  {
+    "id": 4028,
+    "musicId": 449,
+    "musicDifficulty": "append",
+    "playLevelBef": "37",
+    "playLevelAft": "37+"
+  },
+  {
+    "id": 4029,
+    "musicId": 154,
+    "musicDifficulty": "append",
+    "playLevelBef": "32",
+    "playLevelAft": "33"
+  },
+  {
+    "id": 4030,
+    "musicId": 253,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "30"
+  },
+  {
+    "id": 4031,
+    "musicId": 188,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 4033,
+    "musicId": 423,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4043,
+    "musicId": 150,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4045,
+    "musicId": 396,
+    "musicDifficulty": "append",
+    "playLevelBef": "34",
+    "playLevelAft": "34+"
+  },
+  {
+    "id": 4046,
+    "musicId": 310,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4047,
+    "musicId": 89,
+    "musicDifficulty": "append",
+    "playLevelBef": "26",
+    "playLevelAft": "27"
+  },
+  {
+    "id": 4054,
+    "musicId": 156,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 4055,
+    "musicId": 450,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4059,
+    "musicId": 375,
+    "musicDifficulty": "append",
+    "playLevelBef": "27",
+    "playLevelAft": "28"
+  },
+  {
+    "id": 4062,
+    "musicId": 120,
+    "musicDifficulty": "append",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 4063,
+    "musicId": 487,
+    "musicDifficulty": "append",
+    "playLevelBef": "37",
+    "playLevelAft": "37+"
+  },
+  {
+    "id": 4064,
+    "musicId": 266,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4065,
+    "musicId": 41,
+    "musicDifficulty": "append",
+    "playLevelBef": "25",
+    "playLevelAft": "26"
+  },
+  {
+    "id": 4067,
+    "musicId": 474,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 4068,
+    "musicId": 171,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 4069,
+    "musicId": 224,
+    "musicDifficulty": "append",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 4074,
+    "musicId": 182,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 4076,
+    "musicId": 193,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4077,
+    "musicId": 543,
+    "musicDifficulty": "append",
+    "playLevelBef": "36",
+    "playLevelAft": "37"
+  },
+  {
+    "id": 4078,
+    "musicId": 194,
+    "musicDifficulty": "append",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 4080,
+    "musicId": 548,
+    "musicDifficulty": "append",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 4081,
+    "musicId": 105,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 4082,
+    "musicId": 558,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 4083,
+    "musicId": 280,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4086,
+    "musicId": 149,
+    "musicDifficulty": "append",
+    "playLevelBef": "24",
+    "playLevelAft": "24+"
+  },
+  {
+    "id": 4087,
+    "musicId": 562,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 4090,
+    "musicId": 2,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "29"
+  },
+  {
+    "id": 4092,
+    "musicId": 267,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 4093,
+    "musicId": 132,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 4096,
+    "musicId": 77,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4100,
+    "musicId": 292,
+    "musicDifficulty": "append",
+    "playLevelBef": "24",
+    "playLevelAft": "23"
+  },
+  {
+    "id": 4108,
+    "musicId": 623,
+    "musicDifficulty": "append",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 4109,
+    "musicId": 624,
+    "musicDifficulty": "append",
+    "playLevelBef": "33",
+    "playLevelAft": "33+"
+  },
+  {
+    "id": 4110,
+    "musicId": 411,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4112,
+    "musicId": 94,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4113,
+    "musicId": 384,
+    "musicDifficulty": "append",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 4114,
+    "musicId": 627,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4119,
+    "musicId": 256,
+    "musicDifficulty": "append",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 4123,
+    "musicId": 647,
+    "musicDifficulty": "append",
+    "playLevelBef": "36",
+    "playLevelAft": "36+"
+  },
+  {
+    "id": 4124,
+    "musicId": 368,
+    "musicDifficulty": "append",
+    "playLevelBef": "26",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 4125,
+    "musicId": 45,
+    "musicDifficulty": "append",
+    "playLevelBef": "27",
+    "playLevelAft": "26+"
+  },
+  {
+    "id": 4126,
+    "musicId": 311,
+    "musicDifficulty": "append",
+    "playLevelBef": "25",
+    "playLevelAft": "24"
+  },
+  {
+    "id": 4130,
+    "musicId": 585,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4141,
+    "musicId": 135,
+    "musicDifficulty": "append",
+    "playLevelBef": "35",
+    "playLevelAft": "35+"
+  },
+  {
+    "id": 4142,
+    "musicId": 11,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4145,
+    "musicId": 107,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4146,
+    "musicId": 268,
+    "musicDifficulty": "append",
+    "playLevelBef": "32",
+    "playLevelAft": "32+"
+  },
+  {
+    "id": 4148,
+    "musicId": 735,
+    "musicDifficulty": "append",
+    "playLevelBef": "30",
+    "playLevelAft": "30+"
+  },
+  {
+    "id": 4149,
+    "musicId": 662,
+    "musicDifficulty": "append",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 4153,
+    "musicId": 456,
+    "musicDifficulty": "append",
+    "playLevelBef": "32",
+    "playLevelAft": "33"
+  },
+  {
+    "id": 4156,
+    "musicId": 745,
+    "musicDifficulty": "append",
+    "playLevelBef": "36",
+    "playLevelAft": "36+"
+  },
+  {
+    "id": 4157,
+    "musicId": 746,
+    "musicDifficulty": "append",
+    "playLevelBef": "31",
+    "playLevelAft": "31+"
+  },
+  {
+    "id": 4161,
+    "musicId": 755,
+    "musicDifficulty": "append",
+    "playLevelBef": "37",
+    "playLevelAft": "37+"
+  },
+  {
+    "id": 4162,
+    "musicId": 756,
+    "musicDifficulty": "append",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4185,
+    "musicId": 803,
+    "musicDifficulty": "master",
+    "playLevelBef": "26",
+    "playLevelAft": "25+"
+  },
+  {
+    "id": 4317,
+    "musicId": 825,
+    "musicDifficulty": "master",
+    "playLevelBef": "28",
+    "playLevelAft": "28+"
+  },
+  {
+    "id": 4323,
+    "musicId": 826,
+    "musicDifficulty": "master",
+    "playLevelBef": "29",
+    "playLevelAft": "29+"
+  },
+  {
+    "id": 4347,
+    "musicId": 830,
+    "musicDifficulty": "master",
+    "playLevelBef": "27",
+    "playLevelAft": "27+"
+  },
+  {
+    "id": 5369,
+    "musicId": 136,
+    "musicDifficulty": "append",
+    "playLevelBef": "34",
+    "playLevelAft": "34+"
+  },
+  {
+    "id": 5370,
+    "musicId": 777,
+    "musicDifficulty": "append",
+    "playLevelBef": "35",
+    "playLevelAft": "35+"
+  },
+  {
+    "id": 5375,
+    "musicId": 782,
+    "musicDifficulty": "append",
+    "playLevelBef": "34",
+    "playLevelAft": "35"
+  },
+  {
+    "id": 5378,
+    "musicId": 603,
+    "musicDifficulty": "append",
+    "playLevelBef": "25",
+    "playLevelAft": "26"
+  }
+]
