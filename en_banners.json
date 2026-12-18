@@ -11708,5 +11708,27 @@
     "type": "rerun_estimation",
     "rerun": [1828148400000, 1829789999000],
     "tag": "Last Rerun"
+  },
+  {
+    "id": 933,
+    "name": "2026 Christmas Premium Gift Gacha",
+    "sekai_id": 101206,
+    "start": 1797710400000,
+    "end": 1798747199000,
+    "cards": [1052, 1051, 1050, 833, 556, 109],
+    "banner_type": "Premium Gift",
+    "keywords": [],
+    "characters": [2, 8, 9, 16, 17, 24]
+  },
+  {
+    "id": 934,
+    "name": "2026 Black Friday 10x Free Gacha",
+    "sekai_id": 101207,
+    "start": 1797235200000,
+    "end": 1797667199000,
+    "cards": [1047, 1202, 1065, 1141, 1208, 1157],
+    "banner_type": "Free Pull",
+    "keywords": [],
+    "characters": [1, 6, 12, 15, 19, 21]
   }
 ]

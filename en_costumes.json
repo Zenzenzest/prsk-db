@@ -4002,5 +4002,44 @@
         ]
       }
     ]
+  },
+  {
+    "id": 933,
+    "costumes": [
+      {
+        "name": "Gingerbread Navigator",
+        "char_ids": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25
+        ],
+        "bodyAssets": [
+          "cos8088_body",
+          "cos8088_body_02",
+          "cos8088_body_03",
+          "cos8088_body_01"
+        ],
+        "headAssets": [
+          "cos8088_head_01",
+          "cos8088_head_02",
+          "cos8088_head",
+          "cos8088_head_03"
+        ]
+      },
+      {
+        "name": "Peppermint Mariner",
+        "char_ids": [11, 12, 13, 16, 23, 26],
+        "bodyAssets": [
+          "cos8089_body_02",
+          "cos8089_body_03",
+          "cos8089_body",
+          "cos8089_body_01"
+        ],
+        "headAssets": [
+          "cos8089_head_02",
+          "cos8089_head",
+          "cos8089_head_03",
+          "cos8089_head_01"
+        ]
+      }
+    ]
   }
 ]

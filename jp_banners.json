@@ -11014,5 +11014,17 @@
     ],
     "en_id": 931,
     "tag": "Last Rerun"
+  },
+  {
+    "id": 773,
+    "name": "[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ",
+    "sekai_id": 4080,
+    "characters": [1, 3, 8, 12, 15, 17, 18, 24, 26],
+    "banner_type": "Premium Gift",
+    "start": 1797649200000,
+    "end": 1798426799000,
+    "cards": [1202, 774, 1045, 1388, 1279, 974, 1423, 1335, 1158],
+    "keywords": [],
+    "en_id": 0
   }
 ]

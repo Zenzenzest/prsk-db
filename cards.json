@@ -22588,7 +22588,8 @@
     "charId": 16,
     "character": "Kamishiro Rui",
     "unit": "Wonderlands x Showtime",
-    "skillId": 10
+    "skillId": 10,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/An_Inescapable_Pull"
   },
   {
     "id": 1508,
@@ -22602,7 +22603,8 @@
     "charId": 13,
     "character": "Tenma Tsukasa",
     "unit": "Wonderlands x Showtime",
-    "skillId": 7
+    "skillId": 7,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/Energetic_Vocal_Warm-Ups!"
   },
   {
     "id": 1509,
@@ -22617,7 +22619,8 @@
     "character": "KAITO",
     "unit": "Virtual Singers",
     "skillId": 11,
-    "sub_unit": "Wonderlands x Showtime"
+    "sub_unit": "Wonderlands x Showtime",
+    "sekaipedia": "https://www.sekaipedia.org/wiki/The_Resolve_to_Stand_With_Others"
   },
   {
     "id": 1510,
@@ -22631,7 +22634,8 @@
     "charId": 15,
     "character": "Kusanagi Nene",
     "unit": "Wonderlands x Showtime",
-    "skillId": 9
+    "skillId": 9,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/A_Faint_Sense_of_Unease"
   },
   {
     "id": 1511,
@@ -22645,6 +22649,7 @@
     "charId": 14,
     "character": "Otori Emu",
     "unit": "Wonderlands x Showtime",
-    "skillId": 2
+    "skillId": 2,
+    "sekaipedia": "https://www.sekaipedia.org/wiki/Searching_for_the_Miracle_Crystals"
   }
 ]
