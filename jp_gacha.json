@@ -44532,5 +44532,347 @@
         "isWish": []
       }
     ]
+  },
+  {
+    "id": 774,
+    "gachaCardRarityRates": [
+      {
+        "id": 1,
+        "groupId": 1,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 2,
+        "groupId": 1,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 3,
+        "groupId": 1,
+        "cardRarityType": "rarity_4",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 689655,
+        "cardIds": [
+          114, 175, 202, 217, 237, 284, 307, 361, 397, 445, 486, 511, 540, 612,
+          636, 677, 833, 903, 943, 1011, 1039, 1139, 1162, 1223, 1272, 1315,
+          1356, 1422, 1489
+        ],
+        "isWish": []
+      },
+      {
+        "weight": 151515,
+        "cardIds": [
+          115, 116, 139, 152, 176, 177, 203, 204, 219, 238, 239, 255, 285, 286,
+          309, 326, 362, 363, 398, 399, 429, 446, 447, 487, 488, 499, 541, 542,
+          557, 613, 614, 678, 679, 721, 785, 786, 787, 788, 834, 835, 904, 905,
+          944, 945, 974, 1012, 1013, 1097, 1099, 1135, 1140, 1141, 1185, 1186,
+          1187, 1188, 1224, 1225, 1295, 1297, 1316, 1317, 1357, 1358, 1423, 1424
+        ],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 775,
+    "gachaCardRarityRates": [
+      {
+        "id": 1,
+        "groupId": 1,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 2,
+        "groupId": 1,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 3,
+        "groupId": 1,
+        "cardRarityType": "rarity_4",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [
+          114, 115, 116, 139, 152, 175, 176, 177, 202, 203, 204, 217, 219, 237,
+          238, 239, 255, 284, 285, 286, 309, 326, 361, 362, 363, 397, 398, 399,
+          429, 445, 446, 447, 486, 487, 488, 499, 540, 541, 542, 557, 612, 613,
+          614, 677, 678, 679, 721, 833, 834, 835, 903, 904, 905, 943, 944, 945,
+          974, 1011, 1012, 1013, 1097, 1099, 1135, 1139, 1140, 1141, 1223, 1224,
+          1225, 1295, 1297, 1315, 1316, 1317, 1356, 1357, 1358, 1422, 1423, 1424
+        ],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 776,
+    "gachaCardRarityRates": [
+      {
+        "id": 1,
+        "groupId": 1,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 2,
+        "groupId": 1,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 3,
+        "groupId": 1,
+        "cardRarityType": "rarity_4",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [
+          114, 115, 116, 139, 152, 175, 176, 177, 202, 203, 204, 217, 219, 237,
+          238, 239, 255, 284, 285, 286, 309, 326, 361, 362, 363, 397, 398, 399,
+          429, 445, 446, 447, 486, 487, 488, 499, 540, 541, 542, 557, 612, 613,
+          614, 677, 678, 679, 721, 833, 834, 835, 903, 904, 905, 943, 944, 945,
+          974, 1011, 1012, 1013, 1097, 1099, 1135, 1139, 1140, 1141, 1223, 1224,
+          1225, 1295, 1297, 1315, 1316, 1317, 1356, 1357, 1358, 1422, 1423, 1424
+        ],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 777,
+    "gachaCardRarityRates": [
+      {
+        "id": 16,
+        "groupId": 6,
+        "cardRarityType": "rarity_4",
+        "lotteryType": "normal",
+        "rate": 100.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [
+          114, 115, 116, 139, 152, 175, 176, 177, 202, 203, 204, 217, 219, 237,
+          238, 239, 255, 284, 285, 286, 309, 326, 361, 362, 363, 397, 398, 399,
+          429, 445, 446, 447, 486, 487, 488, 499, 540, 541, 542, 557, 612, 613,
+          614, 677, 678, 679, 721, 833, 834, 835, 903, 904, 905, 943, 944, 945,
+          974, 1011, 1012, 1013, 1097, 1099, 1135, 1139, 1140, 1141, 1223, 1224,
+          1225, 1295, 1297
+        ],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 778,
+    "gachaCardRarityRates": [
+      {
+        "id": 9,
+        "groupId": 4,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 10,
+        "groupId": 4,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 11,
+        "groupId": 4,
+        "cardRarityType": "rarity_birthday",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [1512],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 779,
+    "gachaCardRarityRates": [
+      {
+        "id": 9,
+        "groupId": 4,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 10,
+        "groupId": 4,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 11,
+        "groupId": 4,
+        "cardRarityType": "rarity_birthday",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [346, 561, 838, 1055, 1305],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 780,
+    "gachaCardRarityRates": [
+      {
+        "id": 9,
+        "groupId": 4,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 10,
+        "groupId": 4,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 11,
+        "groupId": 4,
+        "cardRarityType": "rarity_birthday",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [1513],
+        "isWish": []
+      }
+    ]
+  },
+  {
+    "id": 781,
+    "gachaCardRarityRates": [
+      {
+        "id": 9,
+        "groupId": 4,
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "id": 10,
+        "groupId": 4,
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "id": 11,
+        "groupId": 4,
+        "cardRarityType": "rarity_birthday",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "pick": {
+      "hasSlots": false,
+      "mechanic": null,
+      "slotCount": 0,
+      "rateUpTotalPercent": null,
+      "slots": []
+    },
+    "gachaDetails": [
+      {
+        "weight": 1,
+        "cardIds": [347, 562, 839, 1056, 1306],
+        "isWish": []
+      }
+    ]
   }
 ]

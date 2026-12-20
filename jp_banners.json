@@ -10548,7 +10548,8 @@
     "end": 1792983599000,
     "cards": [1386, 1368, 1465, 1320],
     "keywords": [],
-    "en_id": 874
+    "en_id": 874,
+    "event_id": 222
   },
   {
     "id": 739,
@@ -10632,7 +10633,8 @@
     "end": 1793415599000,
     "cards": [1417, 1440, 1350, 1266],
     "keywords": [],
-    "en_id": 880
+    "en_id": 880,
+    "event_id": 222
   },
   {
     "id": 746,
@@ -10796,7 +10798,8 @@
     "end": 1795575599000,
     "cards": [1410, 1339, 1470, 1363],
     "keywords": [],
-    "en_id": 894
+    "en_id": 894,
+    "event_id": 226
   },
   {
     "id": 758,
@@ -10856,7 +10859,8 @@
     "end": 1796007599000,
     "cards": [1434, 1289, 1483, 1333],
     "keywords": [],
-    "en_id": 917
+    "en_id": 917,
+    "event_id": 227
   },
   {
     "id": 763,
@@ -11026,5 +11030,103 @@
     "cards": [1202, 774, 1045, 1388, 1279, 974, 1423, 1335, 1158],
     "keywords": [],
     "en_id": 0
+  },
+  {
+    "id": 774,
+    "name": "25時、ナイトコードで。 Memoriesガチャ",
+    "sekai_id": 4081,
+    "characters": [17, 18, 19, 20],
+    "banner_type": "Memories Gacha",
+    "start": 1797822000000,
+    "end": 1798253999000,
+    "cards": [1489, 1162, 1422, 1356],
+    "keywords": [],
+    "en_id": 935,
+    "event_id": 230
+  },
+  {
+    "id": 775,
+    "name": "[100回限定]25時、ナイトコードで。 Memories 育成応援プライズガチャ",
+    "sekai_id": 4082,
+    "characters": [17, 18, 19, 20],
+    "banner_type": "Memories Gacha",
+    "start": 1797822000000,
+    "end": 1798253999000,
+    "cards": [1315, 284, 903, 202],
+    "keywords": [],
+    "en_id": 936,
+    "event_id": 0
+  },
+  {
+    "id": 776,
+    "name": "[初心者応援]25時、ナイトコードで。 Memories グローアップギフトガチャ",
+    "sekai_id": 4083,
+    "characters": [17, 18, 19, 20],
+    "banner_type": "Memories Gacha",
+    "start": 1797822000000,
+    "end": 1798253999000,
+    "cards": [541, 1423, 1316, 446],
+    "keywords": [],
+    "en_id": 937
+  },
+  {
+    "id": 777,
+    "name": "[25時、ナイトコードで。]★4メンバー確定ガチャ",
+    "sekai_id": 4084,
+    "characters": [17, 18, 19, 20],
+    "banner_type": "4★ Guaranteed",
+    "start": 1797822000000,
+    "end": 1802185199000,
+    "cards": [974, 542, 499, 1135],
+    "keywords": [],
+    "en_id": 938
+  },
+  {
+    "id": 778,
+    "name": "[鏡音リン]HAPPY ANNIVERSARY2026ガチャ",
+    "sekai_id": 4085,
+    "characters": [22],
+    "banner_type": "Birthday",
+    "start": 1797951600000,
+    "end": 1798556399000,
+    "cards": [1512],
+    "keywords": [],
+    "en_id": 939
+  },
+  {
+    "id": 779,
+    "name": "[鏡音リン]HAPPY ANNIVERSARYメモリーズガチャ",
+    "sekai_id": 4086,
+    "characters": [22],
+    "banner_type": "Birthday",
+    "start": 1797951600000,
+    "end": 1798556399000,
+    "cards": [1305, 1055, 838, 561, 346],
+    "keywords": [],
+    "en_id": 940
+  },
+  {
+    "id": 780,
+    "name": "[鏡音レン]HAPPY ANNIVERSARY2026ガチャ",
+    "sekai_id": 4087,
+    "characters": [23],
+    "banner_type": "Birthday",
+    "start": 1797951600000,
+    "end": 1798556399000,
+    "cards": [1513],
+    "keywords": [],
+    "en_id": 941
+  },
+  {
+    "id": 781,
+    "name": "[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ",
+    "sekai_id": 4088,
+    "characters": [23],
+    "banner_type": "Birthday",
+    "start": 1797951600000,
+    "end": 1798556399000,
+    "cards": [1306, 1056, 839, 562, 347],
+    "keywords": [],
+    "en_id": 942
   }
 ]

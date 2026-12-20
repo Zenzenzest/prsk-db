@@ -11081,7 +11081,8 @@
     "banner_type": "Memories Gacha",
     "keywords": [],
     "start": 1824145200000,
-    "end": 1824577199000
+    "end": 1824577199000,
+    "event_id": 221
   },
   {
     "id": 875,
@@ -11147,7 +11148,8 @@
     "banner_type": "Memories Gacha",
     "keywords": [],
     "start": 1824577200000,
-    "end": 1825009199000
+    "end": 1825009199000,
+    "event_id": 222
   },
   {
     "id": 881,
@@ -11325,7 +11327,8 @@
     "banner_type": "Memories Gacha",
     "keywords": [],
     "start": 1826740800000,
-    "end": 1827172799000
+    "end": 1827172799000,
+    "event_id": 226
   },
   {
     "id": 895,
@@ -11523,7 +11526,8 @@
     "banner_type": "Memories Gacha",
     "keywords": [],
     "start": 1827172800000,
-    "end": 1827604799000
+    "end": 1827604799000,
+    "event_id": 227
   },
   {
     "id": 918,
@@ -11640,7 +11644,7 @@
     "start": 1797364800000,
     "end": 1798055999000,
     "cards": [1000, 829, 1046, 768, 927, 1135],
-    "banner_type": "Permanent Gacha",
+    "banner_type": "Paid Gacha",
     "keywords": [],
     "characters": [4, 5, 11, 14, 20, 23]
   },
@@ -11730,5 +11734,94 @@
     "banner_type": "Free Pull",
     "keywords": [],
     "characters": [1, 6, 12, 15, 19, 21]
+  },
+  {
+    "id": 935,
+    "name": "Nightcord at 25:00 Memories Gacha",
+    "sekai_id": 4081,
+    "characters": [17, 18, 19, 20],
+    "cards": [1489, 1162, 1422, 1356],
+    "banner_type": "Memories Gacha",
+    "keywords": [],
+    "start": 1829419200000,
+    "end": 1829851199000,
+    "event_id": 230
+  },
+  {
+    "id": 936,
+    "name": "[Limited 100 Pulls] Nightcord at 25:00 Memories: Training Support Prize Gacha",
+    "sekai_id": 4082,
+    "characters": [17, 18, 19, 20],
+    "cards": [1315, 284, 903, 202],
+    "banner_type": "Memories Gacha",
+    "keywords": [],
+    "start": 1829419200000,
+    "end": 1829851199000
+  },
+  {
+    "id": 937,
+    "name": "[Beginner Support] Nightcord at 25:00 Memories: Grow-Up Gift Gacha",
+    "sekai_id": 4083,
+    "characters": [17, 18, 19, 20],
+    "cards": [541, 1423, 1316, 446],
+    "banner_type": "Memories Gacha",
+    "keywords": [],
+    "start": 1829419200000,
+    "end": 1829851199000
+  },
+  {
+    "id": 938,
+    "name": "[Nightcord at 25:00] ★4 Guaranteed  Gacha",
+    "sekai_id": 4084,
+    "characters": [17, 18, 19, 20],
+    "cards": [974, 542, 499, 1135],
+    "banner_type": "4★ Guaranteed",
+    "keywords": [],
+    "start": 1829419200000,
+    "end": 1833782399000
+  },
+  {
+    "id": 939,
+    "name": "Kagamine Rin Happy Anniversary 2027 Gacha",
+    "sekai_id": 4085,
+    "characters": [22],
+    "cards": [1512],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1829548800000,
+    "end": 1830153599000
+  },
+  {
+    "id": 940,
+    "name": "Kagamine Rin Happy Anniversary Memories Gacha",
+    "sekai_id": 4086,
+    "characters": [22],
+    "cards": [1305, 1055, 838, 561, 346],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1829548800000,
+    "end": 1830153599000
+  },
+  {
+    "id": 941,
+    "name": "Kagamine Len Happy Anniversary 2027 Gacha",
+    "sekai_id": 4087,
+    "characters": [23],
+    "cards": [1513],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1829548800000,
+    "end": 1830153599000
+  },
+  {
+    "id": 942,
+    "name": "Kagamine Len Happy Anniversary Memories Gacha",
+    "sekai_id": 4088,
+    "characters": [23],
+    "cards": [1306, 1056, 839, 562, 347],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1829548800000,
+    "end": 1830153599000
   }
 ]

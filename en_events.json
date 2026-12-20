@@ -4581,5 +4581,17 @@
     "type": "Rui 7th Focus Event",
     "music_id": 841,
     "sekaipedia": "https://www.sekaipedia.org/wiki/Grotesque_in_the_Mirror"
+  },
+  {
+    "id": 230,
+    "name": "Nightcord at 25:00 Memories",
+    "unit": "n25",
+    "cards": [],
+    "start": 1829430000000,
+    "end": 1829797199000,
+    "close": 1829861999000,
+    "event_type": "marathon",
+    "keywords": [],
+    "type": "Nightcord at 25:00 Memories Event"
   }
 ]

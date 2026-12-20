@@ -22651,5 +22651,33 @@
     "unit": "Wonderlands x Showtime",
     "skillId": 2,
     "sekaipedia": "https://www.sekaipedia.org/wiki/Searching_for_the_Miracle_Crystals"
+  },
+  {
+    "id": 1512,
+    "name": "Happy Anniversary！！2027",
+    "jp_name": "Happy Anniversary！！2026",
+    "attribute": "Mysterious",
+    "rarity": 5,
+    "card_type": "bday",
+    "jp_released": 1797951600000,
+    "en_released": 1829548800000,
+    "charId": 22,
+    "character": "Kagamine Rin",
+    "unit": "Virtual Singers",
+    "skillId": 14
+  },
+  {
+    "id": 1513,
+    "name": "Happy Anniversary！！2027",
+    "jp_name": "Happy Anniversary！！2026",
+    "attribute": "Cute",
+    "rarity": 5,
+    "card_type": "bday",
+    "jp_released": 1797951600000,
+    "en_released": 1829548800000,
+    "charId": 23,
+    "character": "Kagamine Len",
+    "unit": "Virtual Singers",
+    "skillId": 14
   }
 ]
