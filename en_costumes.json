@@ -4041,5 +4041,108 @@
         ]
       }
     ]
+  },
+  {
+    "id": 943,
+    "costumes": [
+      {
+        "name": "Christmas Eve Starlight",
+        "char_ids": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25
+        ],
+        "bodyAssets": [
+          "cos0909_body_02",
+          "cos0909_body_01",
+          "cos0909_body",
+          "cos0909_body_03"
+        ],
+        "headAssets": [
+          "cos0909_head_02",
+          "cos0909_head_03",
+          "cos0909_head",
+          "cos0909_head_01"
+        ]
+      },
+      {
+        "name": "Starlight",
+        "char_ids": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+          21, 22, 23, 24, 25, 26
+        ],
+        "bodyAssets": [
+          "cos0481_body",
+          "cos0481_body_03",
+          "cos0028_body",
+          "cos0481_body_02",
+          "cos0481_body_01"
+        ],
+        "headAssets": [
+          "cos0481_unique_head_03",
+          "cos0481_unique_head_01",
+          "cos0481_unique_head",
+          "cos0481_unique_head_02",
+          "cos0481_head_02",
+          "cos0481_head",
+          "cos0481_head_01",
+          "cos0481_head_03"
+        ],
+        "hairAssets": ["cos0481_unique_hair"]
+      },
+      {
+        "name": "Gift-wrapping Soldier",
+        "char_ids": [11, 12, 13, 16, 23, 26],
+        "bodyAssets": [
+          "cos0910_body",
+          "cos0910_body_02",
+          "cos0910_body_03",
+          "cos0910_body_01"
+        ],
+        "headAssets": [
+          "cos0910_head",
+          "cos0910_head_01",
+          "cos0910_head_02",
+          "cos0910_head_03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 671,
+    "costumes": [
+      {
+        "name": "Best-dressed Thoroughbred (M)",
+        "char_ids": [11, 12, 13, 16, 23, 26],
+        "bodyAssets": [
+          "cos0917_body",
+          "cos0917_body_03",
+          "cos0917_body_01",
+          "cos0917_body_02"
+        ],
+        "headAssets": [
+          "cos0917_head_01",
+          "cos0917_head_02",
+          "cos0917_head_03",
+          "cos0917_head"
+        ]
+      },
+      {
+        "name": "Best-dressed Thoroughbred (F)",
+        "char_ids": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 17, 18, 19, 20, 21, 22, 24, 25
+        ],
+        "bodyAssets": [
+          "cos0916_body",
+          "cos0916_body_01",
+          "cos0916_body_02",
+          "cos0916_body_03"
+        ],
+        "headAssets": [
+          "cos0916_head_02",
+          "cos0916_head_03",
+          "cos0916_head_01",
+          "cos0916_head"
+        ]
+      }
+    ]
   }
 ]

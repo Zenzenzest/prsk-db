@@ -8478,10 +8478,8 @@
     "cards": [898, 899, 900],
     "banner_type": "Limited Gacha Rerun",
     "keywords": [],
-    "start": 1798689600000,
-    "end": 1798689600000,
-    "type": "rerun_estimation",
-    "rerun": [1796612400000, 1798253999000],
+    "start": 1798315200000,
+    "end": 1799092799000,
     "tag": "Last Rerun"
   },
   {
@@ -8682,14 +8680,14 @@
   },
   {
     "id": 672,
-    "name": "2027 New Year Free Pull Gacha",
+    "name": "2027 New Year's Free Gacha",
     "sekai_id": 879,
     "characters": [3, 5, 12, 13, 19, 22],
     "cards": [1030, 774, 1111, 890, 928, 1224],
     "banner_type": "Free Pull",
     "keywords": [],
     "start": 1798747200000,
-    "end": 1802030399000
+    "end": 1801425599000
   },
   {
     "id": 673,
@@ -8705,7 +8703,7 @@
   },
   {
     "id": 674,
-    "name": "2027 New Year Lucky Bag Gacha",
+    "name": "2027 New Year's Lucky Bag Gacha",
     "sekai_id": 882,
     "characters": [1, 5, 9, 13, 17, 21],
     "cards": [1047, 1202, 1207, 769, 523, 541],
@@ -8716,7 +8714,7 @@
   },
   {
     "id": 675,
-    "name": "2027 New Year Luck Test 1/2 Your Pick Gacha",
+    "name": "2027 New Year 50-50 Your Pick Gacha",
     "sekai_id": 883,
     "characters": [2, 7, 8, 10, 14, 15, 17, 20, 22, 26],
     "cards": [1203, 1158, 1098, 1174, 1209, 1018, 1156, 1157, 1097, 1223],
@@ -8749,7 +8747,7 @@
   },
   {
     "id": 678,
-    "name": "The Drifting Oni of Mahoroba",
+    "name": "Wandering Ogres of Mahoroba Gacha",
     "sekai_id": 886,
     "characters": [5, 12, 22],
     "cards": [1309, 1310, 1311],
@@ -8761,7 +8759,7 @@
   },
   {
     "id": 679,
-    "name": "Blessings of Fortune Talisman Gacha (Large)",
+    "name": "Talismans of Luck & Wealth Gacha (Blue)",
     "sekai_id": 888,
     "characters": [2, 16, 23],
     "cards": [256, 185, 957],
@@ -8772,7 +8770,7 @@
   },
   {
     "id": 680,
-    "name": "Blessings of Fortune Talisman Gacha (Special)",
+    "name": "Talismans of Luck & Wealth Gacha (Red)",
     "sekai_id": 889,
     "characters": [2, 16, 23],
     "cards": [256, 185, 957],
@@ -8783,7 +8781,7 @@
   },
   {
     "id": 681,
-    "name": "Blessings of Fortune Talisman Gacha (Ultimate)",
+    "name": "Talismans of Luck & Wealth Gacha (Purple)",
     "sekai_id": 890,
     "characters": [2, 16, 23],
     "cards": [256, 185, 957],
@@ -8845,10 +8843,8 @@
     "cards": [968, 969, 970],
     "banner_type": "Limited Gacha Rerun",
     "keywords": ["mmj", "more more jump", "momojan", "airi", "airi5", "focus"],
-    "start": 1801368000000,
-    "end": 1801368000000,
-    "type": "rerun_estimation",
-    "rerun": [1799290800000, 1800932399000],
+    "start": 1799438400000,
+    "end": 1800215999000,
     "tag": "Last Rerun"
   },
   {
@@ -11823,5 +11819,16 @@
     "keywords": [],
     "start": 1829548800000,
     "end": 1830153599000
+  },
+  {
+    "id": 943,
+    "name": "Worldwide Costume Gacha Vol. 4",
+    "sekai_id": 877,
+    "start": 1798142400000,
+    "end": 1798833599000,
+    "cards": [869, 1202, 1134, 1065, 701, 678],
+    "banner_type": "Paid Gacha",
+    "keywords": [],
+    "characters": [1, 7, 12, 15, 17, 26]
   }
 ]
