@@ -11830,5 +11830,61 @@
     "banner_type": "Paid Gacha",
     "keywords": [],
     "characters": [1, 7, 12, 15, 17, 26]
+  },
+  {
+    "id": 944,
+    "name": "VIRTUAL SINGER Memories Gacha",
+    "sekai_id": 4089,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "cards": [1419, 1467, 1067, 1472, 1485, 1274],
+    "banner_type": "Memories Gacha",
+    "keywords": [],
+    "start": 1829851200000,
+    "end": 1830283199000,
+    "event_id": 231
+  },
+  {
+    "id": 945,
+    "name": "[Limited 100 Pulls] VIRTUAL SINGER Memories: Training Support Prize Gacha",
+    "sekai_id": 4090,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "cards": [1047, 856, 1036, 1335, 1317, 1322],
+    "banner_type": "Memories Gacha",
+    "keywords": [],
+    "start": 1829851200000,
+    "end": 1830283199000
+  },
+  {
+    "id": 946,
+    "name": "[Beginner Support] VIRTUAL SINGER Memories: Grow-Up Gift Gacha",
+    "sekai_id": 4091,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "cards": [537, 945, 447, 1370, 483, 1158],
+    "banner_type": "Memories Gacha",
+    "keywords": [],
+    "start": 1829851200000,
+    "end": 1830283199000
+  },
+  {
+    "id": 947,
+    "name": "[VIRTUAL SINGER] ★4 Guaranteed  Gacha",
+    "sekai_id": 4092,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "cards": [116, 775, 1000, 430, 276, 506],
+    "banner_type": "4★ Guaranteed",
+    "keywords": [],
+    "start": 1829851200000,
+    "end": 1834214399000
+  },
+  {
+    "id": 948,
+    "name": "Year End & New year Special Prize Gacha",
+    "sekai_id": 4093,
+    "characters": [4, 15, 25],
+    "cards": [1268, 1263, 1157],
+    "banner_type": "Special Prize",
+    "keywords": [],
+    "start": 1830024000000,
+    "end": 1830283199000
   }
 ]

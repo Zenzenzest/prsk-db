@@ -11128,5 +11128,67 @@
     "cards": [1306, 1056, 839, 562, 347],
     "keywords": [],
     "en_id": 942
+  },
+  {
+    "id": 782,
+    "name": "バーチャル・シンガー Memoriesガチャ",
+    "sekai_id": 4089,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "banner_type": "Memories Gacha",
+    "start": 1798254000000,
+    "end": 1798685999000,
+    "cards": [1419, 1467, 1067, 1472, 1485, 1274],
+    "keywords": [],
+    "en_id": 944,
+    "event_id": 231
+  },
+  {
+    "id": 783,
+    "name": "[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ",
+    "sekai_id": 4090,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "banner_type": "Memories Gacha",
+    "start": 1798254000000,
+    "end": 1798685999000,
+    "cards": [1047, 856, 1036, 1335, 1317, 1322],
+    "keywords": [],
+    "en_id": 945,
+    "event_id": 0
+  },
+  {
+    "id": 784,
+    "name": "[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ",
+    "sekai_id": 4091,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "banner_type": "Memories Gacha",
+    "start": 1798254000000,
+    "end": 1798685999000,
+    "cards": [537, 945, 447, 1370, 483, 1158],
+    "keywords": [],
+    "en_id": 946
+  },
+  {
+    "id": 785,
+    "name": "[バーチャル・シンガー]★4メンバー確定ガチャ",
+    "sekai_id": 4092,
+    "characters": [21, 22, 23, 24, 25, 26],
+    "banner_type": "4★ Guaranteed",
+    "start": 1798254000000,
+    "end": 1802617199000,
+    "cards": [116, 775, 1000, 430, 276, 506],
+    "keywords": [],
+    "en_id": 947
+  },
+  {
+    "id": 786,
+    "name": "行く年来る年スペシャルプライズガチャ",
+    "sekai_id": 4093,
+    "characters": [4, 15, 25],
+    "banner_type": "Special Prize",
+    "start": 1798426800000,
+    "end": 1798685999000,
+    "cards": [1268, 1263, 1157],
+    "keywords": [],
+    "en_id": 948
   }
 ]

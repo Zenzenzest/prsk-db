@@ -4592,6 +4592,19 @@
     "close": 1829861999000,
     "event_type": "marathon",
     "keywords": [],
-    "type": "Nightcord at 25:00 Memories Event"
+    "type": "Nightcord at 25:00 Memories Event",
+    "sekaipedia": "https://www.sekaipedia.org/wiki/25-ji,_Nightcord_de._Memories"
+  },
+  {
+    "id": 231,
+    "name": "Virtual Singer Memories",
+    "unit": "vs",
+    "cards": [],
+    "start": 1829862000000,
+    "end": 1830229199000,
+    "close": 1830293999000,
+    "event_type": "marathon",
+    "keywords": [],
+    "type": "Virtual Singer Memories Event"
   }
 ]
