@@ -67128,5 +67128,985 @@
             }
         ],
         "name": "Strange Man"
+    },
+    {
+        "id": 1514,
+        "charId": 7,
+        "costumes": [
+            {
+                "id": 2100049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "07/2241",
+                "thumbnail": "cos2100_unique_head"
+            },
+            {
+                "id": 2100051,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "07/2241a",
+                "thumbnail": "cos2100_unique_head_01"
+            },
+            {
+                "id": 2100053,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "07/2241b",
+                "thumbnail": "cos2100_unique_head_02"
+            },
+            {
+                "id": 2100055,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "07/2241c",
+                "thumbnail": "cos2100_unique_head_03"
+            },
+            {
+                "id": 2100050,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body"
+            },
+            {
+                "id": 2100052,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body_01"
+            },
+            {
+                "id": 2100054,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body_02"
+            },
+            {
+                "id": 2100056,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body_03"
+            },
+            {
+                "id": 2100161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head"
+            },
+            {
+                "id": 2100162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head_01"
+            },
+            {
+                "id": 2100163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head_02"
+            },
+            {
+                "id": 2100164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head_03"
+            },
+            {
+                "id": 2100165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "07/2241n",
+                "thumbnail": "cos2100_unique_hair"
+            }
+        ],
+        "name": "コズミック・ミャオスーツ"
+    },
+    {
+        "id": 1515,
+        "charId": 9,
+        "costumes": [
+            {
+                "id": 2101065,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "09/2242",
+                "thumbnail": "cos2101_unique_head"
+            },
+            {
+                "id": 2101067,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "09/2242a",
+                "thumbnail": "cos2101_unique_head_01"
+            },
+            {
+                "id": 2101069,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "09/2242b",
+                "thumbnail": "cos2101_unique_head_02"
+            },
+            {
+                "id": 2101071,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "09/2242c",
+                "thumbnail": "cos2101_unique_head_03"
+            },
+            {
+                "id": 2101066,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body"
+            },
+            {
+                "id": 2101068,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body_01"
+            },
+            {
+                "id": 2101070,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body_02"
+            },
+            {
+                "id": 2101072,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body_03"
+            },
+            {
+                "id": 2101161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head"
+            },
+            {
+                "id": 2101162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head_01"
+            },
+            {
+                "id": 2101163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head_02"
+            },
+            {
+                "id": 2101164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head_03"
+            },
+            {
+                "id": 2101165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "09/2242n",
+                "thumbnail": "cos2101_unique_hair"
+            }
+        ],
+        "name": "Leaping Heart！"
+    },
+    {
+        "id": 1516,
+        "charId": 14,
+        "costumes": [
+            {
+                "id": 2102081,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "14/2251",
+                "thumbnail": "cos2102_unique_head"
+            },
+            {
+                "id": 2102083,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "14/2251a",
+                "thumbnail": "cos2102_unique_head_01"
+            },
+            {
+                "id": 2102085,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "14/2251b",
+                "thumbnail": "cos2102_unique_head_02"
+            },
+            {
+                "id": 2102087,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "14/2251c",
+                "thumbnail": "cos2102_unique_head_03"
+            },
+            {
+                "id": 2102082,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body"
+            },
+            {
+                "id": 2102084,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body_01"
+            },
+            {
+                "id": 2102086,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body_02"
+            },
+            {
+                "id": 2102088,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body_03"
+            },
+            {
+                "id": 2102161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head"
+            },
+            {
+                "id": 2102162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head_01"
+            },
+            {
+                "id": 2102163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head_02"
+            },
+            {
+                "id": 2102164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head_03"
+            },
+            {
+                "id": 2102165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "14/2251n",
+                "thumbnail": "cos2102_unique_hair"
+            }
+        ],
+        "name": "天翔の若君装束"
+    },
+    {
+        "id": 1517,
+        "charId": 8,
+        "costumes": [
+            {
+                "id": 2103057,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "08/2252",
+                "thumbnail": "cos2103_unique_head"
+            },
+            {
+                "id": 2103059,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "08/2252a",
+                "thumbnail": "cos2103_unique_head_01"
+            },
+            {
+                "id": 2103061,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "08/2252b",
+                "thumbnail": "cos2103_unique_head_02"
+            },
+            {
+                "id": 2103063,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "08/2252c",
+                "thumbnail": "cos2103_unique_head_03"
+            },
+            {
+                "id": 2103058,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body"
+            },
+            {
+                "id": 2103060,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body_01"
+            },
+            {
+                "id": 2103062,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body_02"
+            },
+            {
+                "id": 2103064,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body_03"
+            },
+            {
+                "id": 2103161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head"
+            },
+            {
+                "id": 2103162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head_01"
+            },
+            {
+                "id": 2103163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head_02"
+            },
+            {
+                "id": 2103164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head_03"
+            },
+            {
+                "id": 2103165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "08/2252n",
+                "thumbnail": "cos2103_unique_hair"
+            }
+        ],
+        "name": "幽玄の巫女装束"
+    },
+    {
+        "id": 1518,
+        "charId": 25,
+        "costumes": [
+            {
+                "id": 2104153,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "25/2250",
+                "thumbnail": "cos2104_unique_head"
+            },
+            {
+                "id": 2104155,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "25/2250a",
+                "thumbnail": "cos2104_unique_head_01"
+            },
+            {
+                "id": 2104157,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "25/2250b",
+                "thumbnail": "cos2104_unique_head_02"
+            },
+            {
+                "id": 2104159,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "25/2250c",
+                "thumbnail": "cos2104_unique_head_03"
+            },
+            {
+                "id": 2104154,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body"
+            },
+            {
+                "id": 2104156,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body_01"
+            },
+            {
+                "id": 2104158,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body_02"
+            },
+            {
+                "id": 2104160,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body_03"
+            },
+            {
+                "id": 2104161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head"
+            },
+            {
+                "id": 2104162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head_01"
+            },
+            {
+                "id": 2104163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head_02"
+            },
+            {
+                "id": 2104164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head_03"
+            },
+            {
+                "id": 2104165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "25/2250n",
+                "thumbnail": "cos2104_unique_hair"
+            }
+        ],
+        "name": "月下の天狗装束"
+    },
+    {
+        "id": 1514,
+        "charId": 7,
+        "costumes": [
+            {
+                "id": 2100049,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "07/2241",
+                "thumbnail": "cos2100_unique_head"
+            },
+            {
+                "id": 2100051,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "07/2241a",
+                "thumbnail": "cos2100_unique_head_01"
+            },
+            {
+                "id": 2100053,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "07/2241b",
+                "thumbnail": "cos2100_unique_head_02"
+            },
+            {
+                "id": 2100055,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "07/2241c",
+                "thumbnail": "cos2100_unique_head_03"
+            },
+            {
+                "id": 2100050,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body"
+            },
+            {
+                "id": 2100052,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body_01"
+            },
+            {
+                "id": 2100054,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body_02"
+            },
+            {
+                "id": 2100056,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2241",
+                "thumbnail": "cos2100_body_03"
+            },
+            {
+                "id": 2100161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head"
+            },
+            {
+                "id": 2100162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head_01"
+            },
+            {
+                "id": 2100163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head_02"
+            },
+            {
+                "id": 2100164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2241/a05",
+                "thumbnail": "cos2100_head_03"
+            },
+            {
+                "id": 2100165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "07/2241n",
+                "thumbnail": "cos2100_unique_hair"
+            }
+        ],
+        "name": "コズミック・ミャオスーツ"
+    },
+    {
+        "id": 1515,
+        "charId": 9,
+        "costumes": [
+            {
+                "id": 2101065,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "09/2242",
+                "thumbnail": "cos2101_unique_head"
+            },
+            {
+                "id": 2101067,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "09/2242a",
+                "thumbnail": "cos2101_unique_head_01"
+            },
+            {
+                "id": 2101069,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "09/2242b",
+                "thumbnail": "cos2101_unique_head_02"
+            },
+            {
+                "id": 2101071,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "09/2242c",
+                "thumbnail": "cos2101_unique_head_03"
+            },
+            {
+                "id": 2101066,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body"
+            },
+            {
+                "id": 2101068,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body_01"
+            },
+            {
+                "id": 2101070,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body_02"
+            },
+            {
+                "id": 2101072,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2242",
+                "thumbnail": "cos2101_body_03"
+            },
+            {
+                "id": 2101161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head"
+            },
+            {
+                "id": 2101162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head_01"
+            },
+            {
+                "id": 2101163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head_02"
+            },
+            {
+                "id": 2101164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2242/a02",
+                "thumbnail": "cos2101_head_03"
+            },
+            {
+                "id": 2101165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "09/2242n",
+                "thumbnail": "cos2101_unique_hair"
+            }
+        ],
+        "name": "Leaping Heart！"
+    },
+    {
+        "id": 1516,
+        "charId": 14,
+        "costumes": [
+            {
+                "id": 2102081,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "14/2251",
+                "thumbnail": "cos2102_unique_head"
+            },
+            {
+                "id": 2102083,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "14/2251a",
+                "thumbnail": "cos2102_unique_head_01"
+            },
+            {
+                "id": 2102085,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "14/2251b",
+                "thumbnail": "cos2102_unique_head_02"
+            },
+            {
+                "id": 2102087,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "14/2251c",
+                "thumbnail": "cos2102_unique_head_03"
+            },
+            {
+                "id": 2102082,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body"
+            },
+            {
+                "id": 2102084,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body_01"
+            },
+            {
+                "id": 2102086,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body_02"
+            },
+            {
+                "id": 2102088,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2251",
+                "thumbnail": "cos2102_body_03"
+            },
+            {
+                "id": 2102161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head"
+            },
+            {
+                "id": 2102162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head_01"
+            },
+            {
+                "id": 2102163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head_02"
+            },
+            {
+                "id": 2102164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2251/a01",
+                "thumbnail": "cos2102_head_03"
+            },
+            {
+                "id": 2102165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "14/2251n",
+                "thumbnail": "cos2102_unique_hair"
+            }
+        ],
+        "name": "天翔の若君装束"
+    },
+    {
+        "id": 1517,
+        "charId": 8,
+        "costumes": [
+            {
+                "id": 2103057,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "08/2252",
+                "thumbnail": "cos2103_unique_head"
+            },
+            {
+                "id": 2103059,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "08/2252a",
+                "thumbnail": "cos2103_unique_head_01"
+            },
+            {
+                "id": 2103061,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "08/2252b",
+                "thumbnail": "cos2103_unique_head_02"
+            },
+            {
+                "id": 2103063,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "08/2252c",
+                "thumbnail": "cos2103_unique_head_03"
+            },
+            {
+                "id": 2103058,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body"
+            },
+            {
+                "id": 2103060,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body_01"
+            },
+            {
+                "id": 2103062,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body_02"
+            },
+            {
+                "id": 2103064,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2252",
+                "thumbnail": "cos2103_body_03"
+            },
+            {
+                "id": 2103161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head"
+            },
+            {
+                "id": 2103162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head_01"
+            },
+            {
+                "id": 2103163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head_02"
+            },
+            {
+                "id": 2103164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2252/a02",
+                "thumbnail": "cos2103_head_03"
+            },
+            {
+                "id": 2103165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "08/2252n",
+                "thumbnail": "cos2103_unique_hair"
+            }
+        ],
+        "name": "幽玄の巫女装束"
+    },
+    {
+        "id": 1518,
+        "charId": 25,
+        "costumes": [
+            {
+                "id": 2104153,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "25/2250",
+                "thumbnail": "cos2104_unique_head"
+            },
+            {
+                "id": 2104155,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "25/2250a",
+                "thumbnail": "cos2104_unique_head_01"
+            },
+            {
+                "id": 2104157,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "25/2250b",
+                "thumbnail": "cos2104_unique_head_02"
+            },
+            {
+                "id": 2104159,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "25/2250c",
+                "thumbnail": "cos2104_unique_head_03"
+            },
+            {
+                "id": 2104154,
+                "colorId": 1,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body"
+            },
+            {
+                "id": 2104156,
+                "colorId": 2,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body_01"
+            },
+            {
+                "id": 2104158,
+                "colorId": 3,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body_02"
+            },
+            {
+                "id": 2104160,
+                "colorId": 4,
+                "partType": "body",
+                "assetbundleName": "99/2250",
+                "thumbnail": "cos2104_body_03"
+            },
+            {
+                "id": 2104161,
+                "colorId": 1,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head"
+            },
+            {
+                "id": 2104162,
+                "colorId": 2,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head_01"
+            },
+            {
+                "id": 2104163,
+                "colorId": 3,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head_02"
+            },
+            {
+                "id": 2104164,
+                "colorId": 4,
+                "partType": "head",
+                "assetbundleName": "2250/a02",
+                "thumbnail": "cos2104_head_03"
+            },
+            {
+                "id": 2104165,
+                "colorId": 1,
+                "partType": "hair",
+                "assetbundleName": "25/2250n",
+                "thumbnail": "cos2104_unique_hair"
+            }
+        ],
+        "name": "月下の天狗装束"
     }
 ]

@@ -4605,6 +4605,19 @@
     "close": 1830293999000,
     "event_type": "marathon",
     "keywords": [],
-    "type": "Virtual Singer Memories Event"
+    "type": "Virtual Singer Memories Event",
+    "sekaipedia": "https://www.sekaipedia.org/wiki/VIRTUAL_SINGER_Memories"
+  },
+  {
+    "id": 232,
+    "name": "",
+    "unit": "mixed",
+    "cards": [1516, 1517, 1518, 1519, 1520],
+    "start": 1830294000000,
+    "end": 1831093199000,
+    "close": 1831262399000,
+    "event_type": "cheerful_carnival",
+    "keywords": [],
+    "type": "New Year Event"
   }
 ]

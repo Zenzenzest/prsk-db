@@ -4655,6 +4655,19 @@
     "close": 1798696799000,
     "event_type": "marathon",
     "keywords": [],
-    "type": "Virtual Singer Memories Event"
+    "type": "Virtual Singer Memories Event",
+    "sekaipedia": "https://www.sekaipedia.org/wiki/VIRTUAL_SINGER_Memories"
+  },
+  {
+    "id": 232,
+    "name": "New Year! Operation Smile☆",
+    "unit": "mixed",
+    "cards": [1516, 1517, 1518, 1519, 1520],
+    "start": 1798696800000,
+    "end": 1799495999000,
+    "close": 1799665199000,
+    "event_type": "cheerful_carnival",
+    "keywords": [],
+    "type": "New Year Event"
   }
 ]

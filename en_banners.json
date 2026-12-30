@@ -11886,5 +11886,118 @@
     "keywords": [],
     "start": 1830024000000,
     "end": 1830283199000
+  },
+  {
+    "id": 949,
+    "name": "[New Year 2027] Bloom Festival Gacha: Fluffy Collection",
+    "sekai_id": 4094,
+    "characters": [7, 8, 9, 14, 25],
+    "cards": [1514, 1515, 1516, 1517, 1518],
+    "banner_type": "Bloom Festival",
+    "keywords": [],
+    "start": 1830283200000,
+    "end": 1830628799000,
+    "event_id": 232
+  },
+  {
+    "id": 950,
+    "name": "[New Year 2027] Bloom Festival Gacha: Fluffy Collection -Gold-",
+    "sekai_id": 4095,
+    "characters": [7, 8, 9, 14, 25],
+    "cards": [1514, 1515, 1516, 1517, 1518],
+    "banner_type": "Bloom Festival",
+    "keywords": [],
+    "start": 1830283200000,
+    "end": 1830628799000,
+    "event_id": 232
+  },
+  {
+    "id": 951,
+    "name": "[New Year 2027] 'Test Your Luck' 1/2 Your Pick Gacha",
+    "sekai_id": 4096,
+    "characters": [1, 6, 8, 10, 14, 16, 18, 19, 23, 24],
+    "cards": [1225, 1370, 1202, 1440, 1352, 1321, 1471, 1412, 1423, 1012],
+    "banner_type": "Your Pick",
+    "keywords": [],
+    "start": 1830283200000,
+    "end": 1831233599000
+  },
+  {
+    "id": 952,
+    "name": "[New Year 2027] Premium Gift Gacha",
+    "sekai_id": 4097,
+    "characters": [4, 7, 11, 15, 17, 26],
+    "cards": [1322, 1333, 1301, 1387, 1279, 1315],
+    "banner_type": "Premium Gift",
+    "keywords": [],
+    "start": 1830283200000,
+    "end": 1831233599000
+  },
+  {
+    "id": 953,
+    "name": "[New Year 2027] Happiness Package Gacha: 'Abundant Blessings' Edition",
+    "sekai_id": 4098,
+    "characters": [1, 6, 9, 14, 20, 21],
+    "cards": [537, 1261, 1300, 1066, 1471, 1135],
+    "banner_type": "Happiness Package",
+    "keywords": [],
+    "start": 1830283200000,
+    "end": 1831233599000
+  },
+  {
+    "id": 954,
+    "name": "[New Year 2027] Free New Year Gacha",
+    "sekai_id": 4100,
+    "characters": [3, 5, 12, 13, 19, 22],
+    "cards": [1341, 1262, 1441, 1388, 1410, 1422],
+    "banner_type": "Free Pull",
+    "keywords": [],
+    "start": 1830283200000,
+    "end": 1832961599000
+  },
+  {
+    "id": 955,
+    "name": "Shiho Hinomori Happy Birthday 2028 Gacha",
+    "sekai_id": 4101,
+    "characters": [4],
+    "cards": [1521],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1830585600000,
+    "end": 1831190399000
+  },
+  {
+    "id": 956,
+    "name": "Shiho Hinomori Happy Birthday Memories Gacha",
+    "sekai_id": 4102,
+    "characters": [4],
+    "cards": [1314, 1064, 847, 570, 355],
+    "banner_type": "Birthday",
+    "keywords": [],
+    "start": 1830585600000,
+    "end": 1831190399000
+  },
+  {
+    "id": 957,
+    "name": "Path Between Dreams and Reality Gacha",
+    "sekai_id": 4104,
+    "characters": [8, 14, 25],
+    "cards": [1516, 1517, 1518],
+    "banner_type": "Limited Gacha",
+    "keywords": [],
+    "start": 1830628800000,
+    "end": 1831233599000,
+    "event_id": 232
+  },
+  {
+    "id": 958,
+    "name": "Nightcord at 25:00 World Crown Event Support Gacha",
+    "sekai_id": 4105,
+    "characters": [17, 18, 19, 20, 21],
+    "cards": [1315, 943, 1422, 1356, 1358],
+    "banner_type": "World Link Support",
+    "keywords": [],
+    "start": 1830628800000,
+    "end": 1832097599000
   }
 ]
