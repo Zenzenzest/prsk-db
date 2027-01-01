@@ -4610,7 +4610,7 @@
   },
   {
     "id": 232,
-    "name": "",
+    "name": "New Year! Operation Smile☆",
     "unit": "mixed",
     "cards": [1516, 1517, 1518, 1519, 1520],
     "start": 1830294000000,
@@ -4618,6 +4618,7 @@
     "close": 1831262399000,
     "event_type": "cheerful_carnival",
     "keywords": [],
-    "type": "New Year Event"
+    "type": "New Year Event",
+    "sekaipedia": "https://www.sekaipedia.org/wiki/New_Year!_Operation:_Smile%E2%98%86"
   }
 ]

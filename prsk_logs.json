@@ -2,7 +2,7 @@
   {
     "version": "0.0.1",
     "title": "Feat: Unfinished Home Page",
-    "description": "Home Page and also free from beta :D",
+    "description": "Home Page",
     "date": 1758556800000
   },
   {
@@ -1097,5 +1097,42 @@
       "Fixed Chart Engine not rendering notes from charts whose hi-speed line ends with trailing comma (introduced in ラプラスショコラ)"
     ],
     "date": 1796016656000
+  },
+  {
+    "version": "1.25.0",
+    "title": "Happy New Year",
+    "logs": [
+      "Specific urls will now show details and images in Discord embed",
+      "Added 6th Anniv as main bg image",
+      "Adjusted server toggle style",
+      "Removed WL2 Calculator",
+      "Added Info Page for Cards, Banners, Songs, and Events instead of modals",
+      "Changed footer",
+      "Added Music Player when a song is played (excluding chart viewer)",
+      "Sidenav - Now always open for wider screens",
+      "Landing Page - Layout change",
+      "Landing Page - Added Last Updated dates for EN and JP",
+      "Landing Page - New Cards will now show up as deck images",
+      "Landing Page - Added upcoming songs",
+      "Calendar - Fixed Banner & Event's cards, dates, and countdown alignment",
+      "Calendar - Changed Year & Month selection into dropdown for mobile",
+      "Calendar - Sorted buttons",
+      "Calendar - Added playable vocals for regular songs in compact view, previously you can only play short vocals for alts",
+      "Calendar - Fixed ALT and LIVE release dates",
+      "Timeline - Fixed ALT and LIVE release dates",
+      "Timeline - Fixed Banners/Events that doesnt show up in timeline if it started from previous year",
+      "Stats - Removed Special Cards section",
+      "Stats - Adjusted styling",
+      "Stats - Added Songs in stats",
+      "Filter/Search - Changed into Browse section",
+      "Crystal Calculator - Fixed stale subscriptions when visiting the page after a long while",
+      "Crystal Calculator - Layout change",
+      "Chart Viewer - Some engine improvements",
+      "Chart Viewer - Layout change",
+      "Model Viewer - Added download button to download raw assetbundle of currently selected model",
+      "Model Viewer - Added shareable URLs for selected characters, costumes, and dress-up outfits",
+      "Model Viewer - Layout change"
+    ],
+    "date": 1798765865000
   }
 ]
